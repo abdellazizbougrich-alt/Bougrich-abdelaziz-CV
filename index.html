@@ -37,10 +37,25 @@
                 <span data-lang="fr">Lettre de Motivation</span>
             </a>
         </nav>
-        <div class="lang-controls" role="group" aria-label="Language">
-            <label for="lang-it" class="lang-btn">IT</label>
-            <label for="lang-en" class="lang-btn">EN</label>
-            <label for="lang-fr" class="lang-btn">FR</label>
+        <div class="top-actions">
+            <button type="button" class="top-print-btn" onclick="printCV(event)" aria-label="Print">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                    <rect x="6" y="14" width="12" height="8"></rect>
+                </svg>
+                <span class="print-label">
+                    <span data-lang="it">Stampa</span>
+                    <span data-lang="en">Print</span>
+                    <span data-lang="fr">Imprimer</span>
+                </span>
+            </button>
+            <div class="lang-controls" role="group" aria-label="Language">
+                <label for="lang-it" class="lang-btn">IT</label>
+                <label for="lang-en" class="lang-btn">EN</label>
+                <label for="lang-fr" class="lang-btn">FR</label>
+            </div>
         </div>
     </div>
 
@@ -365,15 +380,32 @@
 
     <!-- Floating actions -->
     <div class="cta-bar no-print">
-        <a class="cta-btn primary" href="#" onclick="printCV(event)" role="button">
-            <span data-lang="it">Scarica PDF</span><span data-lang="en">Download PDF</span><span data-lang="fr">Télécharger PDF</span>
+        <a class="cta-btn primary" href="#" onclick="printCV(event)" role="button" aria-label="Print / Save PDF">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            <span data-lang="it">Stampa / PDF</span><span data-lang="en">Print / PDF</span><span data-lang="fr">Imprimer / PDF</span>
         </a>
-        <a class="cta-btn email-trigger" href="mailto:abdellaziz.bougrich@gmail.com">
+        <a class="cta-btn email-trigger" href="mailto:abdellaziz.bougrich@gmail.com" aria-label="Email">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
             <span data-lang="it">Email</span><span data-lang="en">Email</span><span data-lang="fr">E-mail</span>
         </a>
         <a class="cta-btn"
             href="https://wa.me/393534875880?text=Buongiorno%20Abdelaziz%2C%20ho%20visionato%20il%20suo%20CV%20e%20vorrei%20contattarla."
-            target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <span>WhatsApp</span>
+        </a>
     </div>
 
     <!-- Diploma viewer -->

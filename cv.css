@@ -47,6 +47,16 @@ a:hover { text-decoration: underline; }
 .doc-nav-link:hover { text-decoration: none; background: #f2f2f2; }
 .doc-nav-link.active { color: var(--ink); font-weight: 700; background: #f2f2f2; }
 
+.top-actions { display: flex; align-items: center; gap: 10px; }
+.top-print-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    padding: 5px 10px; font: inherit; font-size: 12px; font-weight: 700;
+    color: var(--ink); background: #fff; border: 1px solid #ddd; border-radius: 4px;
+    cursor: pointer; white-space: nowrap;
+}
+.top-print-btn:hover { background: #f2f2f2; border-color: #bbb; }
+.top-print-btn svg, .cta-btn svg { flex-shrink: 0; }
+
 .lang-controls { display: flex; gap: 2px; }
 .lang-btn {
     cursor: pointer; padding: 5px 10px; font-size: 12px; font-weight: 700;
@@ -205,23 +215,47 @@ section h2 {
     .summary { text-align: left; }
     .letter-meta { flex-direction: column-reverse; gap: 6px; }
     .letter-text p { text-align: left; }
-    .top-bar { padding: 8px 10px; }
+    .top-bar { padding: 8px 10px; gap: 8px; }
     .doc-nav-link { padding: 5px 8px; font-size: 12px; }
+    .top-actions { gap: 6px; }
+    .top-print-btn { padding: 5px 8px; }
+    .top-print-btn .print-label { display: none; }
+    .cta-bar { max-width: calc(100vw - 20px); flex-wrap: wrap; justify-content: center; }
     .cta-btn { padding: 8px 10px; font-size: 12px; }
     .prev-btn { left: 4px; }
     .next-btn { right: 4px; }
 }
 
+@media (max-width: 420px) {
+    .cta-btn span { display: none; }
+    .cta-btn.primary span { display: inline; }
+}
+
 /* ---------- Print / PDF ---------- */
-@page { size: A4; margin: 12mm 14mm; }
+@page { size: A4; margin: 7mm 11mm; }
 
 @media print {
-    body { background: #fff; padding: 0; font-size: 11.5px; }
+    body { background: #fff; padding: 0; font-size: 10.2px; line-height: 1.28; }
     .no-print { display: none !important; }
     .page { max-width: none; padding: 0; box-shadow: none; }
-    .cv-header h1 { font-size: 28px; }
-    .photo { width: 95px; height: 95px; }
-    section { margin-top: 14px; }
+    .cv-header { margin-bottom: 7px; gap: 14px; }
+    .cv-header h1 { font-size: 22px; line-height: 1.1; }
+    .cv-header .subtitle { font-size: 12.5px; margin-top: 2px; }
+    .photo { width: 68px; height: 68px; }
+    section { margin-top: 7px; }
+    section h2 { font-size: 11.5px; padding-bottom: 1.5px; margin-bottom: 4px; }
+    .contact-grid { gap: 1.5px 18px; font-size: 10.2px; }
+    .entry { margin-bottom: 5px; }
+    .entry-date, .entry-org { font-size: 10.2px; margin-bottom: 1px; }
+    .entry ul { padding-left: 13px; }
+    .entry li { margin-bottom: 0.5px; }
+    .two-col { gap: 1.5px 18px; }
+    .kv { padding: 1px 0; }
+    .skills-block + .skills-block { margin-top: 4px; }
+    .skills-block h3 { font-size: 10.5px; margin-bottom: 1.5px; }
+    .skills-list { gap: 1px 18px; }
+    .letter-meta { margin-bottom: 14px; }
+    .letter-text p { margin-bottom: 10px; line-height: 1.55; font-size: 12px; }
     .entry, .kv, .skills-list li { break-inside: avoid; }
     section h2 { break-after: avoid; }
     a { text-decoration: none; }
