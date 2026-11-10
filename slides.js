@@ -70,7 +70,22 @@
         var rafId = 0;
 
         function offsetOf(i) {
-            return slides[i].offsetLeft - track.offsetLeft;
+            var raw = slides[i].offsetLeft - slides[0].offsetLeft;
+            var max = Math.max(0, track.scrollWidth - track.clientWidth);
+            return Math.min(raw, max);
+        }
+
+        function closestSlideIndex(scrollLeft) {
+            var best = 0;
+            var bestDist = Infinity;
+            for (var n = 0; n < count; n++) {
+                var dist = Math.abs(scrollLeft - offsetOf(n));
+                if (dist < bestDist) {
+                    bestDist = dist;
+                    best = n;
+                }
+            }
+            return best;
         }
 
         function restartProgress() {
@@ -92,7 +107,7 @@
 
         function goTo(i) {
             i = (i + count) % count;
-            lockUntil = Date.now() + 750;
+            lockUntil = Date.now() + 950;
             track.scrollTo({ left: offsetOf(i), behavior: reduceMotion ? 'auto' : 'smooth' });
             if (i !== index) setActive(i);
             else restartProgress();
@@ -103,8 +118,7 @@
             if (Date.now() < lockUntil) return;
             cancelAnimationFrame(rafId);
             rafId = requestAnimationFrame(function () {
-                var step = count > 1 ? offsetOf(1) - offsetOf(0) : track.clientWidth;
-                var i = Math.max(0, Math.min(count - 1, Math.round(track.scrollLeft / step)));
+                var i = closestSlideIndex(track.scrollLeft);
                 if (i !== index) setActive(i);
             });
         }, { passive: true });

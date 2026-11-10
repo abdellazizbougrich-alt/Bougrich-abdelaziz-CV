@@ -4,1001 +4,479 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Curriculum Vitae — Abdelaziz Bougrich | Professionista Tecnico-Commerciale</title>
-    <!-- SEO & Accessibility -->
+    <title>Curriculum Vitae — Abdelaziz Bougrich | Tecnico-Commerciale</title>
     <meta name="description"
-        content="Curriculum Vitae di Abdelaziz Bougrich — Professionista Tecnico-Commerciale con oltre 5 anni di esperienza. Residente a Bologna, Italia. Patenti: B, C, D, E, EB, EC, ED.">
-    <!-- Open Graph / LinkedIn / WhatsApp Social Preview -->
+        content="Curriculum Vitae di Abdelaziz Bougrich — Professionista Tecnico-Commerciale con oltre 5 anni di esperienza nelle vendite B2B e nella gestione clienti. Bologna, Italia.">
     <meta property="og:type" content="profile">
     <meta property="og:title" content="Abdelaziz Bougrich — Curriculum Vitae">
     <meta property="og:description"
-        content="Professionista Tecnico-Commerciale con 5+ anni di esperienza nelle vendite tecniche, gestione clienti e logistica commerciale. Bologna, Italia.">
+        content="Professionista Tecnico-Commerciale con oltre 5 anni di esperienza nelle vendite B2B, gestione clienti e logistica. Bologna, Italia.">
     <meta property="og:url" content="https://abdellazizbougrich-alt.github.io/Bougrich-abdelaziz-CV/">
     <meta property="og:image"
         content="https://abdellazizbougrich-alt.github.io/Bougrich-abdelaziz-CV/profile-placeholder.jpeg">
     <meta property="og:locale" content="it_IT">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Abdelaziz Bougrich — Curriculum Vitae">
-    <meta name="twitter:description" content="Professionista Tecnico-Commerciale. Residente a Bologna, Italia.">
     <link rel="icon" type="image/svg+xml"
-        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f172a'/><text x='16' y='21' font-family='sans-serif' font-size='13' font-weight='700' fill='white' text-anchor='middle'>AB</text></svg>">
-    <meta name="theme-color" content="#dc2626">
-    <link rel="stylesheet" href="style.css">
-    <script>document.documentElement.classList.add('js');</script>
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='16' y='21' font-family='sans-serif' font-size='13' font-weight='700' fill='white' text-anchor='middle'>AB</text></svg>">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="cv.css">
 </head>
 
 <body>
-    <!-- Language Toggles -->
+    <!-- Language toggles (must stay before the other blocks) -->
     <input type="radio" name="lang-switch" id="lang-it" checked class="lang-toggle">
     <input type="radio" name="lang-switch" id="lang-en" class="lang-toggle">
     <input type="radio" name="lang-switch" id="lang-fr" class="lang-toggle">
 
     <div class="top-bar no-print">
         <nav class="doc-nav" aria-label="Document Navigation">
-            <a href="index.html" class="doc-nav-link active">
-                <span data-lang="it">Curriculum Vitae</span>
-                <span data-lang="en">Curriculum Vitae</span>
-                <span data-lang="fr">Curriculum Vitae</span>
-            </a>
+            <a href="index.html" class="doc-nav-link active">Curriculum Vitae</a>
             <a href="lettera.html" class="doc-nav-link">
                 <span data-lang="it">Lettera di Presentazione</span>
                 <span data-lang="en">Cover Letter</span>
                 <span data-lang="fr">Lettre de Motivation</span>
             </a>
         </nav>
-        <div class="lang-controls" role="group" aria-label="Language Selector">
+        <div class="lang-controls" role="group" aria-label="Language">
             <label for="lang-it" class="lang-btn">IT</label>
             <label for="lang-en" class="lang-btn">EN</label>
             <label for="lang-fr" class="lang-btn">FR</label>
         </div>
     </div>
 
-    <div class="cv-wrapper">
-        <!-- Sidebar: Photo, Contact, Skills, Driving Licences, Languages -->
-        <aside class="sidebar">
-            <div class="photo-container" id="photoContainer">
-                <img src="profile-placeholder.jpeg" alt="Abdelaziz Bougrich" class="profile-photo" id="profileImg">
-            </div>
+    <main class="page">
 
-            <!-- Availability Badge -->
-            <div class="availability-badge no-print" id="availabilityBadge">
-                <span class="badge-dot" aria-hidden="true"></span>
-                <div class="badge-text">
-                    <strong class="badge-status">
-                        <span data-lang="it">Disponibile per nuove opportunità</span>
-                        <span data-lang="en">Open to Work</span>
-                        <span data-lang="fr">Ouvert aux opportunités</span>
-                    </strong>
-                    <span class="badge-notice">
-                        <span data-lang="it">Disponibilità immediata · Bologna</span>
-                        <span data-lang="en">Immediate availability · Bologna</span>
-                        <span data-lang="fr">Disponibilité immédiate · Bologne</span>
+        <!-- ================= HEADER ================= -->
+        <header class="cv-header">
+            <div>
+                <h1>Abdelaziz Bougrich</h1>
+                <p class="subtitle" data-lang="it">Professionista Tecnico-Commerciale &amp; Gestione Clienti</p>
+                <p class="subtitle" data-lang="en">Technical Sales &amp; Client Relations Professional</p>
+                <p class="subtitle" data-lang="fr">Professionnel Technico-Commercial &amp; Relation Client</p>
+            </div>
+            <img src="profile-placeholder.jpeg" alt="Abdelaziz Bougrich" class="photo">
+        </header>
+
+        <!-- ================= CONTACT ================= -->
+        <section id="contact">
+            <h2><span data-lang="it">Contatti</span><span data-lang="en">Contact</span><span data-lang="fr">Contact</span></h2>
+            <dl class="contact-grid">
+                <div>
+                    <dt><span data-lang="it">Telefono</span><span data-lang="en">Phone</span><span data-lang="fr">Téléphone</span></dt>
+                    <dd><a href="tel:+393534875880">+39 353 487 5880</a></dd>
+                </div>
+                <div>
+                    <dt>Email</dt>
+                    <dd><a class="email-trigger" href="mailto:abdellaziz.bougrich@gmail.com">abdellaziz.bougrich@gmail.com</a></dd>
+                </div>
+                <div>
+                    <dt><span data-lang="it">Indirizzo</span><span data-lang="en">Address</span><span data-lang="fr">Adresse</span></dt>
+                    <dd><span data-lang="it">40131 Bologna, Italia</span><span data-lang="en">40131 Bologna, Italy</span><span data-lang="fr">40131 Bologne, Italie</span></dd>
+                </div>
+                <div>
+                    <dt>LinkedIn</dt>
+                    <dd><a href="https://www.linkedin.com/in/abdelaziz-bougrich-a13671155/" target="_blank"
+                            rel="noopener noreferrer">linkedin.com/in/abdelaziz-bougrich</a></dd>
+                </div>
+                <div>
+                    <dt><span data-lang="it">Patenti</span><span data-lang="en">Driving licences</span><span data-lang="fr">Permis</span></dt>
+                    <dd>B, C, D, E, EB, EC, ED</dd>
+                </div>
+                <div>
+                    <dt><span data-lang="it">Disponibilità</span><span data-lang="en">Availability</span><span data-lang="fr">Disponibilité</span></dt>
+                    <dd><span data-lang="it">Immediata</span><span data-lang="en">Immediate</span><span data-lang="fr">Immédiate</span></dd>
+                </div>
+            </dl>
+        </section>
+
+        <!-- ================= PROFILE ================= -->
+        <section id="profil">
+            <h2><span data-lang="it">Profilo</span><span data-lang="en">Profile</span><span data-lang="fr">Profil</span></h2>
+            <p class="summary" data-lang="it">
+                Professionista tecnico-commerciale con oltre cinque anni di esperienza nella vendita B2B, nella
+                gestione del portafoglio clienti e nel servizio post-vendita. Abituato a lavorare per obiettivi,
+                unisco consulenza tecnica sui prodotti, capacità di negoziazione e una solida esperienza nella
+                gestione di magazzino e punto vendita. Quadrilingue (arabo, inglese, francese, italiano), titolare
+                delle patenti B, C, D, E, EB, EC, ED e disponibile da subito a Bologna e provincia.
+            </p>
+            <p class="summary" data-lang="en">
+                Technical sales professional with over five years of experience in B2B sales, client portfolio
+                management and after-sales service. Target-driven, combining technical product advice and
+                negotiation skills with solid hands-on experience in stock and point-of-sale management. Fluent in
+                four languages (Arabic, English, French, Italian), holder of driving licences B, C, D, E, EB, EC, ED
+                and available immediately in Bologna and the surrounding area.
+            </p>
+            <p class="summary" data-lang="fr">
+                Professionnel technico-commercial fort de plus de cinq ans d'expérience dans la vente B2B, la gestion
+                de portefeuille clients et le service après-vente. Orienté résultats, j'allie conseil technique,
+                sens de la négociation et solide maîtrise de la gestion des stocks et des points de vente.
+                Quadrilingue (arabe, anglais, français, italien), titulaire des permis B, C, D, E, EB, EC, ED et
+                disponible immédiatement à Bologne et ses environs.
+            </p>
+        </section>
+
+        <!-- ================= EXPERIENCE ================= -->
+        <section id="experience">
+            <h2><span data-lang="it">Esperienze Professionali</span><span data-lang="en">Work Experience</span><span data-lang="fr">Expériences Professionnelles</span></h2>
+
+            <article class="entry">
+                <div class="entry-head">
+                    <span class="entry-title">
+                        <span data-lang="it">Rappresentante Tecnico-Commerciale</span>
+                        <span data-lang="en">Technical Sales Representative</span>
+                        <span data-lang="fr">Représentant Technico-Commercial</span>
+                    </span>
+                    <span class="entry-date">
+                        <span data-lang="it">Nov 2019 – Apr 2025</span>
+                        <span data-lang="en">Nov 2019 – Apr 2025</span>
+                        <span data-lang="fr">Nov. 2019 – Avr. 2025</span>
                     </span>
                 </div>
-            </div>
-
-            <!-- Contatti -->
-            <div class="sidebar-section" id="contatti">
-                <h2 data-lang="it">Contatti</h2>
-                <h2 data-lang="en">Contact</h2>
-                <h2 data-lang="fr">Coordonnées</h2>
-                <div class="contact-info">
-                    <p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                            class="contact-icon" aria-hidden="true">
-                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                            <circle cx="12" cy="10" r="3"></circle>
-                        </svg>
-                        <span data-lang="it">Via F. Zanardi 292/2, 40131 Bologna (BO), Italia</span>
-                        <span data-lang="en">Via F. Zanardi 292/2, 40131 Bologna (BO), Italy</span>
-                        <span data-lang="fr">Via F. Zanardi 292/2, 40131 Bologne (BO), Italie</span>
-                    </p>
-                    <p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                            class="contact-icon" aria-hidden="true">
-                            <path
-                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                            </path>
-                        </svg>
-                        <a href="tel:+393534875880">+39 353 487 5880</a>
-                    </p>
-                    <p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                            class="contact-icon" aria-hidden="true">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
-                            </path>
-                            <polyline points="22,6 12,13 2,6"></polyline>
-                        </svg>
-                        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=abdellaziz.bougrich@gmail.com&amp;su=Candidatura%20-%20Abdelaziz%20Bougrich"
-                            target="_blank" rel="noopener noreferrer"
-                            class="email-trigger">abdellaziz.bougrich@gmail.com</a>
-                    </p>
-                    <p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                            class="contact-icon" aria-hidden="true">
-                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
-                            </path>
-                            <rect x="2" y="9" width="4" height="12"></rect>
-                            <circle cx="4" cy="4" r="2"></circle>
-                        </svg>
-                        <a href="https://www.linkedin.com/in/abdelaziz-bougrich-a13671155/" target="_blank"
-                            rel="noopener noreferrer">linkedin.com/in/abdelaziz-bougrich</a>
-                    </p>
-                    <p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                            class="contact-icon" aria-hidden="true">
-                            <circle cx="12" cy="12" r="10"></circle>
-                            <line x1="2" y1="12" x2="22" y2="12"></line>
-                            <path
-                                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
-                            </path>
-                        </svg>
-                        <a href="https://abdellazizbougrich-alt.github.io/Abdelaziz-Bougrich-portfolio/" target="_blank"
-                            rel="noopener noreferrer">Portfolio Professionale</a>
-                    </p>
+                <div class="entry-org">
+                    <span data-lang="it">EGLO Leuchten GmbH — Tangeri-Tetouan-Al Hoceima, Marocco</span>
+                    <span data-lang="en">EGLO Leuchten GmbH — Tangier-Tetouan-Al Hoceima, Morocco</span>
+                    <span data-lang="fr">EGLO Leuchten GmbH — Tanger-Tétouan-Al Hoceima, Maroc</span>
                 </div>
-            </div>
-
-            <!-- Competenze & Patenti -->
-            <div class="sidebar-section" id="competenze">
-                <h2 data-lang="it">Competenze</h2>
-                <h2 data-lang="en">Skills</h2>
-                <h2 data-lang="fr">Compétences</h2>
-
-                <strong class="skills-subtitle" data-lang="it">Competenze Tecniche</strong>
-                <strong class="skills-subtitle" data-lang="en">Hard Skills</strong>
-                <strong class="skills-subtitle" data-lang="fr">Compétences Techniques</strong>
-                <ul class="skills-bullet-list">
-                    <li><span data-lang="it">Vendite Tecniche &amp; Consulenza B2B</span><span data-lang="en">Technical
-                            Sales &amp; B2B Consulting</span><span data-lang="fr">Ventes Techniques &amp; Conseil
-                            B2B</span></li>
-                    <li><span data-lang="it">Sistemi CRM &amp; Gestione Clienti</span><span data-lang="en">CRM Systems
-                            &amp; Client Management</span><span data-lang="fr">Systèmes CRM &amp; Gestion Client</span>
-                    </li>
-                    <li><span data-lang="it">Contabilità &amp; Rendicontazione</span><span data-lang="en">Accounting
-                            &amp; Financial Reporting</span><span data-lang="fr">Comptabilité &amp; Reporting</span>
-                    </li>
-                    <li><span data-lang="it">Gestione Magazzino &amp; Operazioni di Cassa</span><span
-                            data-lang="en">Inventory Control &amp; Cashiering</span><span data-lang="fr">Gestion des
-                            Stocks &amp; Tenue de Caisse</span></li>
-                    <li>Microsoft Office Suite (Excel, Word, PowerPoint)</li>
+                <ul data-lang="it">
+                    <li>Gestione e sviluppo di un portafoglio di clienti B2B nell'area Tangeri-Tetouan, con relazioni commerciali durature.</li>
+                    <li>Definizione di strategie di vendita personalizzate e consulenza tecnica sui prodotti di illuminazione, con obiettivi trimestrali raggiunti in modo costante.</li>
+                    <li>Coordinamento di post-vendita, logistica degli ordini e assistenza tecnica ai clienti.</li>
+                    <li>Supervisione dell'inventario e ottimizzazione del controllo scorte e dei riassortimenti.</li>
                 </ul>
+                <ul data-lang="en">
+                    <li>Managed and grew a B2B client portfolio across the Tangier-Tetouan region, building long-term business relationships.</li>
+                    <li>Designed tailored sales strategies and provided technical advice on lighting products, consistently meeting quarterly targets.</li>
+                    <li>Coordinated after-sales service, order logistics and technical customer support.</li>
+                    <li>Supervised inventory and improved stock control and replenishment.</li>
+                </ul>
+                <ul data-lang="fr">
+                    <li>Gestion et développement d'un portefeuille de clients B2B dans la région Tanger-Tétouan, avec des relations commerciales durables.</li>
+                    <li>Élaboration de stratégies de vente personnalisées et conseil technique sur les produits d'éclairage ; objectifs trimestriels atteints de manière régulière.</li>
+                    <li>Coordination du service après-vente, de la logistique des commandes et de l'assistance technique.</li>
+                    <li>Supervision de l'inventaire et optimisation du contrôle des stocks et des réapprovisionnements.</li>
+                </ul>
+            </article>
 
-                <strong class="skills-subtitle" data-lang="it">Competenze Trasversali</strong>
-                <strong class="skills-subtitle" data-lang="en">Soft Skills</strong>
-                <strong class="skills-subtitle" data-lang="fr">Compétences Transversales</strong>
-
-                <!-- Soft Skills Slider (swipe on mobile, arrows/dots on desktop, auto-play) -->
-                <div class="soft-slider" id="softSlider" role="region" aria-roledescription="carousel"
-                    aria-label="Soft Skills">
-                    <div class="soft-track" id="softTrack">
-                        <article class="soft-slide is-active" role="group" aria-roledescription="slide"
-                            aria-label="1 / 4">
-                            <span class="soft-num" aria-hidden="true">01</span>
-                            <span class="soft-ico" aria-hidden="true">
-                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
-                                    <polyline points="16 7 22 7 22 13"></polyline>
-                                </svg>
-                            </span>
-                            <div class="soft-text">
-                                <h3 class="soft-title">
-                                    <span data-lang="it">Gestione Commerciale &amp; Negoziazione</span>
-                                    <span data-lang="en">Sales Management &amp; Negotiation</span>
-                                    <span data-lang="fr">Gestion des Ventes &amp; Négociation</span>
-                                </h3>
-                                <p class="soft-desc">
-                                    <span data-lang="it">Sviluppo del portafoglio clienti e trattative orientate al risultato.</span>
-                                    <span data-lang="en">Growing client portfolios and closing results-driven deals.</span>
-                                    <span data-lang="fr">Développement du portefeuille clients et négociations orientées résultats.</span>
-                                </p>
-                            </div>
-                        </article>
-
-                        <article class="soft-slide" role="group" aria-roledescription="slide" aria-label="2 / 4">
-                            <span class="soft-num" aria-hidden="true">02</span>
-                            <span class="soft-ico" aria-hidden="true">
-                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"></path>
-                                    <path d="M9 18h6"></path>
-                                    <path d="M10 22h4"></path>
-                                </svg>
-                            </span>
-                            <div class="soft-text">
-                                <h3 class="soft-title">
-                                    <span data-lang="it">Problem Solving Operativo</span>
-                                    <span data-lang="en">Operational Problem Solving</span>
-                                    <span data-lang="fr">Résolution de Problèmes</span>
-                                </h3>
-                                <p class="soft-desc">
-                                    <span data-lang="it">Soluzioni rapide e pratiche agli imprevisti di vendita e magazzino.</span>
-                                    <span data-lang="en">Fast, practical fixes for sales and warehouse challenges.</span>
-                                    <span data-lang="fr">Solutions rapides et concrètes aux imprévus de vente et de stock.</span>
-                                </p>
-                            </div>
-                        </article>
-
-                        <article class="soft-slide" role="group" aria-roledescription="slide" aria-label="3 / 4">
-                            <span class="soft-num" aria-hidden="true">03</span>
-                            <span class="soft-ico" aria-hidden="true">
-                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"></path>
-                                    <path d="M21 16v2a4 4 0 0 1-4 4h-5"></path>
-                                </svg>
-                            </span>
-                            <div class="soft-text">
-                                <h3 class="soft-title">
-                                    <span data-lang="it">Assistenza Clienti &amp; Post-Vendita</span>
-                                    <span data-lang="en">Customer Service &amp; After-Sales</span>
-                                    <span data-lang="fr">Service Client &amp; Après-Vente</span>
-                                </h3>
-                                <p class="soft-desc">
-                                    <span data-lang="it">Supporto attento e coordinamento post-vendita per fidelizzare il cliente.</span>
-                                    <span data-lang="en">Attentive support and after-sales follow-up that builds loyalty.</span>
-                                    <span data-lang="fr">Accompagnement attentif et suivi après-vente pour fidéliser.</span>
-                                </p>
-                            </div>
-                        </article>
-
-                        <article class="soft-slide" role="group" aria-roledescription="slide" aria-label="4 / 4">
-                            <span class="soft-num" aria-hidden="true">04</span>
-                            <span class="soft-ico" aria-hidden="true">
-                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
-                                    <circle cx="9" cy="7" r="4"></circle>
-                                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
-                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                                </svg>
-                            </span>
-                            <div class="soft-text">
-                                <h3 class="soft-title">
-                                    <span data-lang="it">Lavoro in Team &amp; Adattabilità</span>
-                                    <span data-lang="en">Teamwork &amp; Adaptability</span>
-                                    <span data-lang="fr">Travail en Équipe &amp; Adaptabilité</span>
-                                </h3>
-                                <p class="soft-desc">
-                                    <span data-lang="it">Collaborazione efficace e flessibilità in contesti sempre diversi.</span>
-                                    <span data-lang="en">Effective collaboration and flexibility in ever-changing settings.</span>
-                                    <span data-lang="fr">Collaboration efficace et flexibilité dans des contextes variés.</span>
-                                </p>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="soft-controls no-print">
-                        <button type="button" class="soft-arrow soft-prev" id="softPrev" aria-label="Precedente">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <polyline points="15 18 9 12 15 6"></polyline>
-                            </svg>
-                        </button>
-                        <div class="soft-dots" id="softDots" role="tablist" aria-label="Soft Skills">
-                            <button type="button" class="soft-dot is-active" role="tab" aria-label="1"></button>
-                            <button type="button" class="soft-dot" role="tab" aria-label="2"></button>
-                            <button type="button" class="soft-dot" role="tab" aria-label="3"></button>
-                            <button type="button" class="soft-dot" role="tab" aria-label="4"></button>
-                        </div>
-                        <button type="button" class="soft-arrow soft-next" id="softNext" aria-label="Successivo">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <polyline points="9 18 15 12 9 6"></polyline>
-                            </svg>
-                        </button>
-                    </div>
-                    <div class="soft-progress no-print" aria-hidden="true"><span id="softProgress"></span></div>
+            <article class="entry">
+                <div class="entry-head">
+                    <span class="entry-title">
+                        <span data-lang="it">Addetto alle Vendite e Cassiere</span>
+                        <span data-lang="en">Store Associate &amp; Cashier</span>
+                        <span data-lang="fr">Employé de Magasin &amp; Caissier</span>
+                    </span>
+                    <span class="entry-date">
+                        <span data-lang="it">Mar 2018 – Ott 2018</span>
+                        <span data-lang="en">Mar 2018 – Oct 2018</span>
+                        <span data-lang="fr">Mars 2018 – Oct. 2018</span>
+                    </span>
                 </div>
-
-                <strong class="skills-subtitle" data-lang="it">Patenti di Guida</strong>
-                <strong class="skills-subtitle" data-lang="en">Driving Licences</strong>
-                <strong class="skills-subtitle" data-lang="fr">Permis de Conduire</strong>
-                <div class="cv-driving-block">
-                    <div class="cv-driving-header">
-                        <span class="cv-driving-badge" aria-hidden="true">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cv-driving-ico">
-                                <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"></path>
-                                <circle cx="7" cy="17" r="2"></circle>
-                                <path d="M9 17h6"></path>
-                                <circle cx="17" cy="17" r="2"></circle>
-                            </svg>
-                        </span>
-                        <span class="cv-driving-title">
-                            <span data-lang="it">Categorie Abilitate</span>
-                            <span data-lang="en">Licensed Categories</span>
-                            <span data-lang="fr">Catégories Validées</span>
-                        </span>
-                    </div>
-                    <div class="cv-licence-badges" role="list" aria-label="Driving Licences B, C, D, E, EB, EC, ED">
-                        <span class="cv-lic-tile" role="listitem" style="--i:0"
-                            title="Categoria B — Autovetture / Light Vehicles">
-                            <svg class="cv-lic-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"></path>
-                                <circle cx="7" cy="17" r="2"></circle>
-                                <path d="M9 17h6"></path>
-                                <circle cx="17" cy="17" r="2"></circle>
-                            </svg>
-                            <b class="cv-lic-letter">B</b>
-                        </span>
-                        <span class="cv-lic-tile" role="listitem" style="--i:1"
-                            title="Categoria C — Autocarri &gt;3.5t / Heavy Trucks">
-                            <svg class="cv-lic-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path>
-                                <path d="M15 18H9"></path>
-                                <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"></path>
-                                <circle cx="17" cy="18" r="2"></circle>
-                                <circle cx="7" cy="18" r="2"></circle>
-                            </svg>
-                            <b class="cv-lic-letter">C</b>
-                        </span>
-                        <span class="cv-lic-tile" role="listitem" style="--i:2"
-                            title="Categoria D — Autobus / Passenger Transport">
-                            <svg class="cv-lic-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M8 6v6"></path>
-                                <path d="M15 6v6"></path>
-                                <path d="M2 12h19.6"></path>
-                                <path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"></path>
-                                <circle cx="7" cy="18" r="2"></circle>
-                                <path d="M9 18h5"></path>
-                                <circle cx="16" cy="18" r="2"></circle>
-                            </svg>
-                            <b class="cv-lic-letter">D</b>
-                        </span>
-                        <span class="cv-lic-tile" role="listitem" style="--i:3"
-                            title="Categoria E — Rimorchi Pesanti / Heavy Trailers">
-                            <svg class="cv-lic-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <rect x="2" y="5" width="16" height="11" rx="1.5"></rect>
-                                <path d="M18 13h4"></path>
-                                <circle cx="7" cy="18.5" r="2"></circle>
-                                <circle cx="13" cy="18.5" r="2"></circle>
-                            </svg>
-                            <b class="cv-lic-letter">E</b>
-                        </span>
-                        <span class="cv-lic-tile cv-lic-trailer" role="listitem" style="--i:4"
-                            title="Categoria EB — Auto + Rimorchio / Vehicle + Trailer">
-                            <svg class="cv-lic-svg" viewBox="0 0 48 24" fill="none" stroke="currentColor"
-                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"></path>
-                                <circle cx="7" cy="17" r="2"></circle>
-                                <path d="M9 17h6"></path>
-                                <circle cx="17" cy="17" r="2"></circle>
-                                <path d="M22 14h5"></path>
-                                <rect x="27" y="8" width="19" height="8" rx="1.5"></rect>
-                                <circle cx="33" cy="18" r="2"></circle>
-                                <circle cx="40" cy="18" r="2"></circle>
-                            </svg>
-                            <b class="cv-lic-letter">EB</b>
-                        </span>
-                        <span class="cv-lic-tile cv-lic-trailer" role="listitem" style="--i:5"
-                            title="Categoria EC — Autoarticolati / Articulated Heavy Trucks">
-                            <svg class="cv-lic-svg" viewBox="0 0 48 24" fill="none" stroke="currentColor"
-                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path>
-                                <path d="M15 18H9"></path>
-                                <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"></path>
-                                <circle cx="17" cy="18" r="2"></circle>
-                                <circle cx="7" cy="18" r="2"></circle>
-                                <path d="M22 14h5"></path>
-                                <rect x="27" y="6" width="19" height="10" rx="1.5"></rect>
-                                <circle cx="33" cy="18" r="2"></circle>
-                                <circle cx="40" cy="18" r="2"></circle>
-                            </svg>
-                            <b class="cv-lic-letter">EC</b>
-                        </span>
-                        <span class="cv-lic-tile cv-lic-trailer" role="listitem" style="--i:6"
-                            title="Categoria ED — Autosnodati / Articulated Coaches">
-                            <svg class="cv-lic-svg" viewBox="0 0 48 24" fill="none" stroke="currentColor"
-                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M8 6v6"></path>
-                                <path d="M15 6v6"></path>
-                                <path d="M2 12h19.6"></path>
-                                <path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"></path>
-                                <circle cx="7" cy="18" r="2"></circle>
-                                <path d="M9 18h5"></path>
-                                <circle cx="16" cy="18" r="2"></circle>
-                                <path d="M22 14h5"></path>
-                                <rect x="27" y="7" width="19" height="9" rx="1.5"></rect>
-                                <circle cx="33" cy="18" r="2"></circle>
-                                <circle cx="40" cy="18" r="2"></circle>
-                            </svg>
-                            <b class="cv-lic-letter">ED</b>
-                        </span>
-                    </div>
-                    <p class="cv-driving-note">
-                        <span data-lang="it">Patenti B, C, D, E, EB, EC, ED · Disponibile a trasferte</span>
-                        <span data-lang="en">Licences B, C, D, E, EB, EC, ED · Available for travel</span>
-                        <span data-lang="fr">Permis B, C, D, E, EB, EC, ED · Disponible pour déplacements</span>
-                    </p>
+                <div class="entry-org">
+                    <span data-lang="it">BİM Birleşik Mağazalar A.Ş. — Rabat, Marocco</span>
+                    <span data-lang="en">BİM Birleşik Mağazalar A.Ş. — Rabat, Morocco</span>
+                    <span data-lang="fr">BİM Birleşik Mağazalar A.Ş. — Rabat, Maroc</span>
                 </div>
+                <ul data-lang="it">
+                    <li>Gestione della cassa e accoglienza dei clienti con precisione e rapidità, riducendo i tempi di attesa.</li>
+                    <li>Ricezione merci, riassortimento degli scaffali e controllo delle scorte del punto vendita.</li>
+                </ul>
+                <ul data-lang="en">
+                    <li>Handled checkout operations and customer service accurately and quickly, reducing waiting times.</li>
+                    <li>Managed goods receipt, shelf restocking and in-store stock control.</li>
+                </ul>
+                <ul data-lang="fr">
+                    <li>Tenue de caisse et accueil client avec précision et rapidité, contribuant à réduire les temps d'attente.</li>
+                    <li>Réception des marchandises, réapprovisionnement des rayons et suivi des stocks du magasin.</li>
+                </ul>
+            </article>
+
+            <article class="entry">
+                <div class="entry-head">
+                    <span class="entry-title">
+                        <span data-lang="it">Tirocinio di Fine Studi — Analisi dei Processi</span>
+                        <span data-lang="en">Final-Year Intern — Process Analysis</span>
+                        <span data-lang="fr">Stagiaire de Fin d'Études — Analyse des Processus</span>
+                    </span>
+                    <span class="entry-date">
+                        <span data-lang="it">Mar 2017</span>
+                        <span data-lang="en">Mar 2017</span>
+                        <span data-lang="fr">Mars 2017</span>
+                    </span>
+                </div>
+                <div class="entry-org">
+                    <span data-lang="it">ONEE – Settore Acqua — Guelmim, Marocco</span>
+                    <span data-lang="en">ONEE – Water Division — Guelmim, Morocco</span>
+                    <span data-lang="fr">ONEE – Branche Eau — Guelmim, Maroc</span>
+                </div>
+                <ul data-lang="it">
+                    <li>Analisi dei processi operativi e amministrativi nell'ambito del progetto di fine studi.</li>
+                    <li>Redazione di report con proposte di miglioramento della gestione dei servizi.</li>
+                </ul>
+                <ul data-lang="en">
+                    <li>Analysed operational and administrative processes as part of the final-year project.</li>
+                    <li>Wrote reports with recommendations to improve service management.</li>
+                </ul>
+                <ul data-lang="fr">
+                    <li>Analyse des processus opérationnels et administratifs dans le cadre du projet de fin d'études.</li>
+                    <li>Rédaction de rapports proposant des pistes d'amélioration de la gestion des services.</li>
+                </ul>
+            </article>
+
+            <article class="entry">
+                <div class="entry-head">
+                    <span class="entry-title">
+                        <span data-lang="it">Tirocinante Contabile e Amministrativo</span>
+                        <span data-lang="en">Accounting &amp; Administrative Intern</span>
+                        <span data-lang="fr">Stagiaire Comptable et Administratif</span>
+                    </span>
+                    <span class="entry-date">
+                        <span data-lang="it">Lug 2016</span>
+                        <span data-lang="en">Jul 2016</span>
+                        <span data-lang="fr">Juil. 2016</span>
+                    </span>
+                </div>
+                <div class="entry-org">
+                    <span data-lang="it">TAN-FISC — Tan-Tan, Marocco</span>
+                    <span data-lang="en">TAN-FISC — Tan-Tan, Morocco</span>
+                    <span data-lang="fr">TAN-FISC — Tan-Tan, Maroc</span>
+                </div>
+                <ul data-lang="it">
+                    <li>Registrazione delle fatture, archiviazione documentale e supporto alla rendicontazione finanziaria.</li>
+                </ul>
+                <ul data-lang="en">
+                    <li>Recorded invoices, filed documents and supported financial reporting.</li>
+                </ul>
+                <ul data-lang="fr">
+                    <li>Saisie des factures, classement des documents et participation au reporting financier.</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- ================= EDUCATION ================= -->
+        <section id="formation">
+            <h2><span data-lang="it">Istruzione</span><span data-lang="en">Education</span><span data-lang="fr">Formation</span></h2>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <span class="entry-title">
+                        <span data-lang="it">Diploma di Tecnico Specializzato in Gestione d'Impresa (Bac+2)</span>
+                        <span data-lang="en">Specialised Technician Diploma in Business Management (2-year degree)</span>
+                        <span data-lang="fr">Diplôme de Technicien Spécialisé en Gestion des Entreprises (Bac+2)</span>
+                    </span>
+                    <span class="entry-date">2015 – 2017</span>
+                </div>
+                <div class="entry-org">
+                    <span data-lang="it">ISTA — Istituto Specializzato di Tecnologia Applicata, Marocco</span>
+                    <span data-lang="en">ISTA — Specialised Institute of Applied Technology, Morocco</span>
+                    <span data-lang="fr">ISTA — Institut Spécialisé de Technologie Appliquée, Maroc</span>
+                </div>
+                <button type="button" class="degree-link no-print" onclick="openModal(0)">
+                    <span data-lang="it">Vedi diploma</span><span data-lang="en">View diploma</span><span data-lang="fr">Voir le diplôme</span>
+                </button>
             </div>
 
-            <!-- Lingue (QCER / CEFR) -->
-            <div class="sidebar-section" id="lingue">
-                <h2 data-lang="it">Lingue (QCER)</h2>
-                <h2 data-lang="en">Languages (CEFR)</h2>
-                <h2 data-lang="fr">Langues (CECRL)</h2>
-                <div class="lang-skill-group">
-                    <div class="lang-item">
-                        <div class="lang-info">
-                            <span class="lang-name" data-lang="it">Arabo</span>
-                            <span class="lang-name" data-lang="en">Arabic</span>
-                            <span class="lang-name" data-lang="fr">Arabe</span>
-                            <span class="lang-level" data-lang="it">C2 · Madrelingua</span>
-                            <span class="lang-level" data-lang="en">C2 · Native</span>
-                            <span class="lang-level" data-lang="fr">C2 · Langue maternelle</span>
-                        </div>
-                        <div class="lang-bar-bg">
-                            <div class="lang-bar-fill" style="width:100%;"></div>
-                        </div>
-                    </div>
-                    <div class="lang-item">
-                        <div class="lang-info">
-                            <span class="lang-name" data-lang="it">Inglese</span>
-                            <span class="lang-name" data-lang="en">English</span>
-                            <span class="lang-name" data-lang="fr">Anglais</span>
-                            <span class="lang-level" data-lang="it">C1 · Avanzato / Professionale</span>
-                            <span class="lang-level" data-lang="en">C1 · Full Professional</span>
-                            <span class="lang-level" data-lang="fr">C1 · Professionnel</span>
-                        </div>
-                        <div class="lang-bar-bg">
-                            <div class="lang-bar-fill" style="width:85%;"></div>
-                        </div>
-                    </div>
-                    <div class="lang-item">
-                        <div class="lang-info">
-                            <span class="lang-name" data-lang="it">Francese</span>
-                            <span class="lang-name" data-lang="en">French</span>
-                            <span class="lang-name" data-lang="fr">Français</span>
-                            <span class="lang-level" data-lang="it">B2 · Intermedio Superiore</span>
-                            <span class="lang-level" data-lang="en">B2 · Upper Intermediate</span>
-                            <span class="lang-level" data-lang="fr">B2 · Avancé</span>
-                        </div>
-                        <div class="lang-bar-bg">
-                            <div class="lang-bar-fill" style="width:75%;"></div>
-                        </div>
-                    </div>
-                    <div class="lang-item">
-                        <div class="lang-info">
-                            <span class="lang-name" data-lang="it">Italiano</span>
-                            <span class="lang-name" data-lang="en">Italian</span>
-                            <span class="lang-name" data-lang="fr">Italien</span>
-                            <span class="lang-level" data-lang="it">B1 · Intermedio</span>
-                            <span class="lang-level" data-lang="en">B1 · Intermediate</span>
-                            <span class="lang-level" data-lang="fr">B1 · Intermédiaire</span>
-                        </div>
-                        <div class="lang-bar-bg">
-                            <div class="lang-bar-fill" style="width:60%;"></div>
-                        </div>
-                    </div>
+            <div class="entry">
+                <div class="entry-head">
+                    <span class="entry-title">
+                        <span data-lang="it">Laurea Triennale in Studi Inglesi (Bac+3)</span>
+                        <span data-lang="en">Bachelor's Degree in English Studies</span>
+                        <span data-lang="fr">Licence Fondamentale en Études Anglaises (Bac+3)</span>
+                    </span>
+                    <span class="entry-date">2010 – 2014</span>
+                </div>
+                <div class="entry-org">
+                    <span data-lang="it">Università Ibn Zohr — Agadir, Marocco</span>
+                    <span data-lang="en">Ibn Zohr University — Agadir, Morocco</span>
+                    <span data-lang="fr">Université Ibn Zohr — Agadir, Maroc</span>
+                </div>
+                <button type="button" class="degree-link no-print" onclick="openModal(1)">
+                    <span data-lang="it">Vedi diploma</span><span data-lang="en">View diploma</span><span data-lang="fr">Voir le diplôme</span>
+                </button>
+            </div>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <span class="entry-title">
+                        <span data-lang="it">Diploma di Maturità in Lettere Moderne</span>
+                        <span data-lang="en">High School Diploma in Modern Literature</span>
+                        <span data-lang="fr">Baccalauréat en Lettres Modernes</span>
+                    </span>
+                    <span class="entry-date">2010</span>
+                </div>
+                <div class="entry-org">
+                    <span data-lang="it">Liceo Moulay Rachid — Marocco</span>
+                    <span data-lang="en">Moulay Rachid High School — Morocco</span>
+                    <span data-lang="fr">Lycée Moulay Rachid — Maroc</span>
+                </div>
+                <button type="button" class="degree-link no-print" onclick="openModal(2)">
+                    <span data-lang="it">Vedi diploma</span><span data-lang="en">View diploma</span><span data-lang="fr">Voir le diplôme</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- ================= LANGUAGES ================= -->
+        <section id="langues">
+            <h2><span data-lang="it">Lingue</span><span data-lang="en">Languages</span><span data-lang="fr">Langues</span></h2>
+            <div class="two-col">
+                <div class="kv">
+                    <span><span data-lang="it">Arabo</span><span data-lang="en">Arabic</span><span data-lang="fr">Arabe</span></span>
+                    <span><span data-lang="it">Madrelingua</span><span data-lang="en">Native</span><span data-lang="fr">Langue maternelle</span></span>
+                </div>
+                <div class="kv">
+                    <span><span data-lang="it">Inglese</span><span data-lang="en">English</span><span data-lang="fr">Anglais</span></span>
+                    <span><span data-lang="it">C1 — Avanzato</span><span data-lang="en">C1 — Advanced</span><span data-lang="fr">C1 — Avancé</span></span>
+                </div>
+                <div class="kv">
+                    <span><span data-lang="it">Francese</span><span data-lang="en">French</span><span data-lang="fr">Français</span></span>
+                    <span><span data-lang="it">B2 — Intermedio superiore</span><span data-lang="en">B2 — Upper intermediate</span><span data-lang="fr">B2 — Intermédiaire avancé</span></span>
+                </div>
+                <div class="kv">
+                    <span><span data-lang="it">Italiano</span><span data-lang="en">Italian</span><span data-lang="fr">Italien</span></span>
+                    <span><span data-lang="it">B1 — Intermedio</span><span data-lang="en">B1 — Intermediate</span><span data-lang="fr">B1 — Intermédiaire</span></span>
                 </div>
             </div>
-        </aside>
+        </section>
 
-        <!-- Main Content: Header, Profile, Experience, Education, GDPR Footer -->
-        <main class="main-content">
-            <header>
-                <h1><span class="first-name">Abdelaziz</span> <span class="last-name">BOUGRICH</span></h1>
-                <p class="subtitle" data-lang="it">Professionista Tecnico-Commerciale &amp; Gestione Clienti</p>
-                <p class="subtitle" data-lang="en">Technical Sales &amp; Client Management Professional</p>
-                <p class="subtitle" data-lang="fr">Professionnel Technico-Commercial &amp; Relation Client</p>
-            </header>
+        <!-- ================= SKILLS ================= -->
+        <section id="competences">
+            <h2><span data-lang="it">Competenze</span><span data-lang="en">Skills</span><span data-lang="fr">Compétences</span></h2>
 
-            <section id="profilo">
-                <h2 data-lang="it">Profilo Professionale</h2>
-                <h2 data-lang="en">Professional Profile</h2>
-                <h2 data-lang="fr">Profil Professionnel</h2>
+            <div class="skills-block">
+                <h3><span data-lang="it">Competenze tecniche</span><span data-lang="en">Technical skills</span><span data-lang="fr">Compétences techniques</span></h3>
+                <ul class="skills-list">
+                    <li><span data-lang="it">Vendita tecnica e consulenza B2B</span><span data-lang="en">Technical sales &amp; B2B consulting</span><span data-lang="fr">Vente technique et conseil B2B</span></li>
+                    <li><span data-lang="it">CRM e gestione del portafoglio clienti</span><span data-lang="en">CRM &amp; client portfolio management</span><span data-lang="fr">CRM et gestion de portefeuille clients</span></li>
+                    <li><span data-lang="it">Gestione magazzino e operazioni di cassa</span><span data-lang="en">Stock management &amp; cash handling</span><span data-lang="fr">Gestion des stocks et tenue de caisse</span></li>
+                    <li><span data-lang="it">Contabilità di base e reporting</span><span data-lang="en">Basic accounting &amp; reporting</span><span data-lang="fr">Comptabilité de base et reporting</span></li>
+                    <li>Microsoft Office (Excel, Word, PowerPoint)</li>
+                </ul>
+            </div>
 
-                <div class="profile-grid">
-                    <div class="profile-variant" data-lang="it">
-                        <p>Professionista affidabile e orientato ai risultati con oltre cinque anni di esperienza nel
-                            settore tecnico-commerciale, nell'assistenza clienti e nella gestione operativa di punto
-                            vendita e magazzino. Dotato di solide capacità di comunicazione, negoziazione e
-                            organizzazione, ho maturato competenze trasversali nello sviluppo del portafoglio clienti,
-                            nel coordinamento post-vendita e nel controllo delle scorte. In possesso delle patenti di
-                            guida <strong>B, C, D, E, EB, EC, ED</strong>, garantisco massima flessibilità operativa e
-                            disponibilità immediata a Bologna e provincia.</p>
-                    </div>
+            <div class="skills-block">
+                <h3><span data-lang="it">Competenze trasversali</span><span data-lang="en">Soft skills</span><span data-lang="fr">Compétences transversales</span></h3>
+                <ul class="skills-list">
+                    <li><span data-lang="it">Negoziazione e orientamento al risultato</span><span data-lang="en">Negotiation &amp; results orientation</span><span data-lang="fr">Négociation et sens du résultat</span></li>
+                    <li><span data-lang="it">Assistenza clienti e post-vendita</span><span data-lang="en">Customer service &amp; after-sales</span><span data-lang="fr">Service client et après-vente</span></li>
+                    <li><span data-lang="it">Problem solving</span><span data-lang="en">Problem solving</span><span data-lang="fr">Résolution de problèmes</span></li>
+                    <li><span data-lang="it">Lavoro di squadra e adattabilità</span><span data-lang="en">Teamwork &amp; adaptability</span><span data-lang="fr">Travail en équipe et adaptabilité</span></li>
+                </ul>
+            </div>
+        </section>
+    </main>
 
-                    <div class="profile-variant" data-lang="en">
-                        <p>Reliable and results-driven professional with over five years of experience in technical
-                            sales, customer service, and store/warehouse operations. Equipped with strong communication,
-                            negotiation, and organizational skills, I have developed solid expertise in client portfolio
-                            management, after-sales coordination, and inventory control. Holding full driving licences
-                            (categories <strong>B, C, D, E, EB, EC, ED</strong>), I offer complete operational
-                            flexibility and immediate availability in Bologna, Italy.</p>
-                    </div>
-
-                    <div class="profile-variant" data-lang="fr">
-                        <p>Professionnel fiable et orienté vers les résultats avec plus de cinq ans d'expérience dans le
-                            secteur technico-commercial, le service client et la gestion opérationnelle des stocks et
-                            points de vente. Doté de solides compétences en communication, négociation et organisation,
-                            j'ai développé une expertise confirmée dans la gestion de portefeuille clients et le suivi
-                            après-vente. Titulaire des permis de conduire <strong>B, C, D, E, EB, EC, ED</strong>,
-                            j'offre une disponibilité immédiate à Bologne, Italie.</p>
-                    </div>
-                </div>
-            </section>
-
-            <section id="esperienza">
-                <h2 data-lang="it">Esperienza Lavorativa</h2>
-                <h2 data-lang="en">Work Experience</h2>
-                <h2 data-lang="fr">Expérience Professionnelle</h2>
-
-                <article class="experience-item">
-                    <div class="item-header">
-                        <span class="item-title" data-lang="it">Rappresentante Tecnico-Commerciale</span>
-                        <span class="item-title" data-lang="en">Technical Sales Representative</span>
-                        <span class="item-title" data-lang="fr">Représentant Technico-Commercial</span>
-
-                        <span class="item-date" data-lang="it">Nov 2019 — Apr 2025</span>
-                        <span class="item-date" data-lang="en">Nov 2019 — Apr 2025</span>
-                        <span class="item-date" data-lang="fr">Nov 2019 — Avr 2025</span>
-                    </div>
-                    <div class="item-meta" data-lang="it">EGLO Leuchten GmbH · Tangeri-Tetouan-Al Hoceima, Marocco</div>
-                    <div class="item-meta" data-lang="en">EGLO Leuchten GmbH · Tangier-Tetouan-Al Hoceima, Morocco</div>
-                    <div class="item-meta" data-lang="fr">EGLO Leuchten GmbH · Tanger-Tétouan-Al Hoceima, Maroc</div>
-
-                    <div class="item-content" data-lang="it">
-                        <ul>
-                            <li><strong>Gestito</strong> un portafoglio clienti B2B attivo nell'area Tangeri-Tetouan,
-                                consolidando relazioni commerciali durature e fidelizzando la clientela.</li>
-                            <li><strong>Sviluppato</strong> strategie di vendita personalizzate e consulenza tecnica sui
-                                prodotti, raggiungendo costantemente gli obiettivi commerciali trimestrali.</li>
-                            <li><strong>Coordinato</strong> le attività di post-vendita, logistica ordini e assistenza
-                                tecnica, garantendo elevati standard qualitativi nel servizio al cliente.</li>
-                            <li><strong>Supervisionato</strong> l'inventario di magazzino e ottimizzato il controllo
-                                delle scorte e dei rifornimenti.</li>
-                        </ul>
-                    </div>
-                    <div class="item-content" data-lang="en">
-                        <ul>
-                            <li><strong>Managed</strong> an active B2B client portfolio across the Tangier-Tetouan
-                                region, building lasting commercial relationships and driving customer loyalty.</li>
-                            <li><strong>Developed</strong> tailored sales strategies and technical product consulting,
-                                consistently achieving quarterly commercial targets.</li>
-                            <li><strong>Coordinated</strong> after-sales, order logistics, and technical support
-                                activities, ensuring high-quality standards in customer service delivery.</li>
-                            <li><strong>Supervised</strong> warehouse inventory and optimized stock control and
-                                replenishment processes.</li>
-                        </ul>
-                    </div>
-                    <div class="item-content" data-lang="fr">
-                        <ul>
-                            <li><strong>Géré</strong> un portefeuille actif de clients B2B dans la région
-                                Tanger-Tétouan, en développant des relations commerciales durables et en fidélisant la
-                                clientèle.</li>
-                            <li><strong>Élaboré</strong> des stratégies de vente personnalisées et un conseil technique
-                                produits, atteignant systématiquement les objectifs commerciaux trimestriels.</li>
-                            <li><strong>Coordonné</strong> les activités d'après-vente, la logistique des commandes et
-                                l'assistance technique avec un haut niveau de qualité.</li>
-                            <li><strong>Supervisé</strong> l'inventaire et optimisé le contrôle des stocks et des
-                                approvisionnements.</li>
-                        </ul>
-                    </div>
-                </article>
-
-                <article class="experience-item">
-                    <div class="item-header">
-                        <span class="item-title" data-lang="it">Addetto alle Vendite e Operazioni di Cassa</span>
-                        <span class="item-title" data-lang="en">Store Associate &amp; Cashier</span>
-                        <span class="item-title" data-lang="fr">Employé de Magasin &amp; Caissier</span>
-
-                        <span class="item-date" data-lang="it">Mar 2018 — Ott 2018</span>
-                        <span class="item-date" data-lang="en">Mar 2018 — Oct 2018</span>
-                        <span class="item-date" data-lang="fr">Mar 2018 — Oct 2018</span>
-                    </div>
-
-                    <div class="item-meta" data-lang="it">BİM Birleşik Mağazalar A.Ş · Rabat, Marocco</div>
-                    <div class="item-meta" data-lang="en">BİM Birleşik Mağazalar A.Ş · Rabat, Morocco</div>
-                    <div class="item-meta" data-lang="fr">BİM Birleşik Mağazalar A.Ş · Rabat, Maroc</div>
-
-                    <div class="item-content" data-lang="it">
-                        <ul>
-                            <li><strong>Gestito</strong> le operazioni di cassa e l'accoglienza clienti con precisione e
-                                rapidità, riducendo i tempi di attesa e migliorando il servizio.</li>
-                            <li><strong>Organizzato</strong> la ricezione merci, il rifornimento degli scaffali e il
-                                controllo delle scorte in magazzino.</li>
-                        </ul>
-                    </div>
-                    <div class="item-content" data-lang="en">
-                        <ul>
-                            <li><strong>Managed</strong> cashier operations and customer assistance with accuracy and
-                                speed, reducing wait times and improving overall satisfaction.</li>
-                            <li><strong>Organized</strong> goods reception, shelf restocking, and warehouse stock
-                                management to ensure continuous product availability.</li>
-                        </ul>
-                    </div>
-                    <div class="item-content" data-lang="fr">
-                        <ul>
-                            <li><strong>Géré</strong> les opérations de caisse et l'accueil client avec précision et
-                                rapidité, réduisant les temps d'attente.</li>
-                            <li><strong>Organisé</strong> la réception des marchandises, le réapprovisionnement des
-                                rayons et la gestion des stocks en magasin.</li>
-                        </ul>
-                    </div>
-                </article>
-
-                <article class="experience-item">
-                    <div class="item-header">
-                        <span class="item-title" data-lang="it">Tirocinante — Analisi Processi Operativi</span>
-                        <span class="item-title" data-lang="en">Operations Analysis Intern (Final Project)</span>
-                        <span class="item-title" data-lang="fr">Stagiaire — Analyse des Processus (PFE)</span>
-
-                        <span class="item-date" data-lang="it">Mar 2017</span>
-                        <span class="item-date" data-lang="en">Mar 2017</span>
-                        <span class="item-date" data-lang="fr">Mar 2017</span>
-                    </div>
-                    <div class="item-meta" data-lang="it">ONEE-Branche Eau · Guelmim, Marocco</div>
-                    <div class="item-meta" data-lang="en">ONEE-Branche Eau · Guelmim, Morocco</div>
-                    <div class="item-meta" data-lang="fr">ONEE-Branche Eau · Guelmim, Maroc</div>
-
-                    <div class="item-content" data-lang="it">
-                        <ul>
-                            <li><strong>Svolto</strong> tirocinio curriculare per il progetto di fine studi, focalizzato
-                                sull'analisi dei processi operativi e gestionali.</li>
-                            <li><strong>Redatto</strong> report tecnici per l'ottimizzazione del servizio e della
-                                gestione amministrativa.</li>
-                        </ul>
-                    </div>
-                    <div class="item-content" data-lang="en">
-                        <ul>
-                            <li><strong>Completed</strong> final year project internship focused on analyzing
-                                operational and administrative processes.</li>
-                            <li><strong>Prepared</strong> technical reports aimed at improving service efficiency and
-                                resource management.</li>
-                        </ul>
-                    </div>
-                    <div class="item-content" data-lang="fr">
-                        <ul>
-                            <li><strong>Réalisé</strong> le stage de projet de fin d'études axé sur l'analyse des
-                                processus opérationnels et administratifs.</li>
-                            <li><strong>Rédigé</strong> des rapports techniques pour l'amélioration de la gestion des
-                                services.</li>
-                        </ul>
-                    </div>
-                </article>
-
-                <article class="experience-item">
-                    <div class="item-header">
-                        <span class="item-title" data-lang="it">Tirocinante Contabile e Amministrativo</span>
-                        <span class="item-title" data-lang="en">Accounting &amp; Administrative Intern</span>
-                        <span class="item-title" data-lang="fr">Stagiaire Comptable et Administratif</span>
-
-                        <span class="item-date" data-lang="it">Lug 2016</span>
-                        <span class="item-date" data-lang="en">Jul 2016</span>
-                        <span class="item-date" data-lang="fr">Juil 2016</span>
-                    </div>
-                    <div class="item-meta" data-lang="it">TAN-FISC · Tan-Tan, Marocco</div>
-                    <div class="item-meta" data-lang="en">TAN-FISC · Tan-Tan, Morocco</div>
-                    <div class="item-meta" data-lang="fr">TAN-FISC · Tan-Tan, Maroc</div>
-
-                    <div class="item-content" data-lang="it">
-                        <ul>
-                            <li><strong>Supportato</strong> il reparto di contabilità aziendale nella registrazione
-                                fatture, archiviazione documentale e rendicontazione finanziaria.</li>
-                        </ul>
-                    </div>
-                    <div class="item-content" data-lang="en">
-                        <ul>
-                            <li><strong>Supported</strong> the corporate accounting department with invoice
-                                registration, document filing, and financial reporting.</li>
-                        </ul>
-                    </div>
-                    <div class="item-content" data-lang="fr">
-                        <ul>
-                            <li><strong>Assuré</strong> le suivi de la saisie des factures, du classement documentaire
-                                et du reporting financier au sein du service comptable.</li>
-                        </ul>
-                    </div>
-                </article>
-            </section>
-
-            <section id="formazione">
-                <h2 data-lang="it">Istruzione e Formazione</h2>
-                <h2 data-lang="en">Education</h2>
-                <h2 data-lang="fr">Formation Académique</h2>
-
-                <div class="education-item">
-                    <div class="item-header">
-                        <span class="item-title" data-lang="it">Diploma Tecnico Superiore in Gestione d'Impresa
-                            (Bac+2)</span>
-                        <span class="item-title" data-lang="en">Diploma in Business Management (Bac+2)</span>
-                        <span class="item-title" data-lang="fr">Diplôme de Technicien Spécialisé en Gestion des
-                            Entreprises (Bac+2)</span>
-
-                        <span class="item-date">2015 — 2017</span>
-                    </div>
-                    <div class="item-meta">
-                        <span data-lang="it">ISTA — Istituto Specializzato di Tecnologia Applicata · Marocco</span>
-                        <span data-lang="en">ISTA — Specialized Institute of Applied Technology · Morocco</span>
-                        <span data-lang="fr">ISTA — Institut Spécialisé de Technologie Appliquée · Maroc</span>
-                    </div>
-                    <button type="button" class="btn-view-degree no-print" onclick="openModal(0)">
-                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                            <circle cx="12" cy="12" r="3"></circle>
-                        </svg>
-                        <span data-lang="it">Visualizza Certificato</span>
-                        <span data-lang="en">View Certificate</span>
-                        <span data-lang="fr">Voir le Diplôme</span>
-                    </button>
-                </div>
-
-                <div class="education-item">
-                    <div class="item-header">
-                        <span class="item-title" data-lang="it">Laurea Triennale in Studi Inglesi (Bac+3)</span>
-                        <span class="item-title" data-lang="en">Bachelor's Degree in English Studies (Bac+3)</span>
-                        <span class="item-title" data-lang="fr">Licence Fondamentale en Études Anglaises (Bac+3)</span>
-
-                        <span class="item-date">2010 — 2014</span>
-                    </div>
-                    <div class="item-meta">
-                        <span data-lang="it">Università Ibn Zohr · Agadir, Marocco</span>
-                        <span data-lang="en">Ibn Zohr University · Agadir, Morocco</span>
-                        <span data-lang="fr">Université Ibn Zohr · Agadir, Maroc</span>
-                    </div>
-                    <button type="button" class="btn-view-degree no-print" onclick="openModal(1)">
-                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                            <circle cx="12" cy="12" r="3"></circle>
-                        </svg>
-                        <span data-lang="it">Visualizza Certificato</span>
-                        <span data-lang="en">View Certificate</span>
-                        <span data-lang="fr">Voir le Diplôme</span>
-                    </button>
-                </div>
-
-                <div class="education-item">
-                    <div class="item-header">
-                        <span class="item-title" data-lang="it">Diploma di Maturità in Lettere Moderne</span>
-                        <span class="item-title" data-lang="en">High School Diploma in Modern Literature</span>
-                        <span class="item-title" data-lang="fr">Baccalauréat en Lettres Modernes</span>
-
-                        <span class="item-date">2010</span>
-                    </div>
-                    <div class="item-meta">
-                        <span data-lang="it">Liceo Moulay Rachid · Marocco</span>
-                        <span data-lang="en">Lycée Moulay Rachid · Morocco</span>
-                        <span data-lang="fr">Lycée Moulay Rachid · Maroc</span>
-                    </div>
-                    <button type="button" class="btn-view-degree no-print" onclick="openModal(2)">
-                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                            <circle cx="12" cy="12" r="3"></circle>
-                        </svg>
-                        <span data-lang="it">Visualizza Certificato</span>
-                        <span data-lang="en">View Certificate</span>
-                        <span data-lang="fr">Voir le Diplôme</span>
-                    </button>
-                </div>
-            </section>
-
-            <!-- Signature Footer -->
-            <footer class="cv-footer">
-                <div class="cv-signature">
-                    <span class="cv-signature-name">Abdelaziz Bougrich</span>
-                </div>
-            </footer>
-        </main>
-    </div>
-
-    <!-- Floating CTA Action Bar -->
+    <!-- Floating actions -->
     <div class="cta-bar no-print">
-        <a class="cta-btn cta-print" onclick="printCV(event)" href="#" role="button" aria-label="Stampa CV">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <polyline points="6 9 6 2 18 2 18 9"></polyline>
-                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
-                <rect x="6" y="14" width="12" height="8"></rect>
-            </svg>
-            <span data-lang="it">Stampa CV</span><span data-lang="en">Print CV</span><span
-                data-lang="fr">Imprimer</span>
+        <a class="cta-btn primary" href="#" onclick="printCV(event)" role="button">
+            <span data-lang="it">Scarica PDF</span><span data-lang="en">Download PDF</span><span data-lang="fr">Télécharger PDF</span>
         </a>
-        <a class="cta-btn cta-pdf" onclick="downloadPDF(event)" href="#" role="button" aria-label="Salva PDF"
-            title="Salva come PDF A4">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                <polyline points="7 10 12 15 17 10"></polyline>
-                <line x1="12" y1="15" x2="12" y2="3"></line>
-            </svg>
-            <span data-lang="it">Scarica PDF</span><span data-lang="en">Save PDF</span><span
-                data-lang="fr">Télécharger PDF</span>
+        <a class="cta-btn email-trigger" href="mailto:abdellaziz.bougrich@gmail.com">
+            <span data-lang="it">Email</span><span data-lang="en">Email</span><span data-lang="fr">E-mail</span>
         </a>
-        <a class="cta-btn cta-email email-trigger"
-            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=abdellaziz.bougrich@gmail.com&amp;su=Candidatura%20-%20Abdelaziz%20Bougrich"
-            target="_blank" rel="noopener noreferrer" aria-label="Email">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                <polyline points="22,6 12,13 2,6"></polyline>
-            </svg>
-            <span data-lang="it">Contattami</span><span data-lang="en">Email Me</span><span
-                data-lang="fr">M'écrire</span>
-        </a>
-        <a class="cta-btn cta-whatsapp"
+        <a class="cta-btn"
             href="https://wa.me/393534875880?text=Buongiorno%20Abdelaziz%2C%20ho%20visionato%20il%20suo%20CV%20e%20vorrei%20contattarla."
-            target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"
-                aria-hidden="true">
-                <path
-                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z">
-                </path>
-            </svg>
-            <span data-lang="it">WhatsApp</span><span data-lang="en">WhatsApp</span><span data-lang="fr">WhatsApp</span>
-        </a>
+            target="_blank" rel="noopener noreferrer">WhatsApp</a>
     </div>
 
-    <!-- Modal Gallery HTML -->
+    <!-- Diploma viewer -->
     <div id="degreeModal" class="modal no-print" onclick="closeModal(event)" role="dialog" aria-modal="true"
         aria-labelledby="modalCaption">
-        <span class="modal-close" onclick="closeModal(event)" aria-label="Chiudi">&times;</span>
+        <span class="modal-close" onclick="closeModal(event)" aria-label="Close">&times;</span>
         <div class="modal-content-wrapper" onclick="event.stopPropagation()">
-            <img class="modal-content" id="modalImage" src="assets/diplome-ista.jpeg" alt="Certificato di studio">
-            <button type="button" class="modal-nav prev-btn" onclick="changeImage(-1)"
-                aria-label="Precedente">&#10094;</button>
-            <button type="button" class="modal-nav next-btn" onclick="changeImage(1)"
-                aria-label="Successivo">&#10095;</button>
+            <img class="modal-content" id="modalImage" src="assets/diplome-ista.jpeg" alt="">
+            <button type="button" class="modal-nav prev-btn" onclick="changeImage(-1)" aria-label="Previous">&#10094;</button>
+            <button type="button" class="modal-nav next-btn" onclick="changeImage(1)" aria-label="Next">&#10095;</button>
             <div id="modalCaption"></div>
         </div>
     </div>
 
-    <!-- Scripts -->
     <script>
-        function getActiveLangFilename() {
-            const isIt = document.getElementById('lang-it').checked;
-            const isFr = document.getElementById('lang-fr').checked;
-            if (isIt) return 'CV_Abdelaziz_Bougrich_IT';
-            if (isFr) return 'CV_Abdelaziz_Bougrich_FR';
-            return 'CV_Abdelaziz_Bougrich_EN';
+        function activeLang() {
+            if (document.getElementById('lang-fr').checked) return 'fr';
+            if (document.getElementById('lang-en').checked) return 'en';
+            return 'it';
         }
 
         function printCV(e) {
             if (e) e.preventDefault();
-            const originalTitle = document.title;
-            document.title = getActiveLangFilename();
+            const original = document.title;
+            document.title = 'CV_Abdelaziz_Bougrich_' + activeLang().toUpperCase();
             window.print();
-            setTimeout(() => { document.title = originalTitle; }, 1500);
+            setTimeout(function () { document.title = original; }, 1500);
         }
 
-        function downloadPDF(e) {
-            if (e) e.preventDefault();
-            printCV(e);
-        }
-
-        // Synchronize html[lang] attribute and email links when language radio changes
-        function isMobileDevice() {
-            return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) ||
-                (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-        }
-
+        // Email links: Gmail compose on desktop, mailto on mobile
         function updateEmailLinks() {
             const email = 'abdellaziz.bougrich@gmail.com';
-            const isIt = document.getElementById('lang-it').checked;
-            const isFr = document.getElementById('lang-fr').checked;
-
-            let subject = 'Job Application - Abdelaziz Bougrich';
-            if (isIt) subject = 'Candidatura - Abdelaziz Bougrich';
-            else if (isFr) subject = 'Candidature - Abdelaziz Bougrich';
-
-            const encodedSubject = encodeURIComponent(subject);
-            const mobile = isMobileDevice();
-
+            const subjects = { it: 'Candidatura - Abdelaziz Bougrich', en: 'Job Application - Abdelaziz Bougrich', fr: 'Candidature - Abdelaziz Bougrich' };
+            const subject = encodeURIComponent(subjects[activeLang()]);
+            const mobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
             document.querySelectorAll('.email-trigger').forEach(function (link) {
                 if (mobile) {
-                    link.href = 'mailto:' + email + '?subject=' + encodedSubject;
+                    link.href = 'mailto:' + email + '?subject=' + subject;
                     link.removeAttribute('target');
-                    link.removeAttribute('rel');
                 } else {
-                    link.href = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + email + '&su=' + encodedSubject;
-                    link.setAttribute('target', '_blank');
-                    link.setAttribute('rel', 'noopener noreferrer');
+                    link.href = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + email + '&su=' + subject;
+                    link.target = '_blank';
+                    link.rel = 'noopener noreferrer';
                 }
             });
         }
-
         updateEmailLinks();
 
         document.querySelectorAll('input[name="lang-switch"]').forEach(function (radio) {
             radio.addEventListener('change', function () {
-                const lang = this.id.replace('lang-', '');
-                document.documentElement.setAttribute('lang', lang);
+                document.documentElement.lang = activeLang();
                 updateEmailLinks();
             });
         });
 
-        // Mobile Scroll hide/show CTA bar
-        let lastScrollTop = 0;
+        // Hide action bar while scrolling down on mobile
+        let lastY = 0;
         const ctaBar = document.querySelector('.cta-bar');
-
         window.addEventListener('scroll', function () {
-            if (window.innerWidth <= 850) {
-                const st = window.pageYOffset || document.documentElement.scrollTop;
-                if (st > lastScrollTop && st > 150) {
-                    ctaBar.classList.add('cta-hidden');
-                } else if (st < lastScrollTop - 5 || st <= 150) {
-                    ctaBar.classList.remove('cta-hidden');
-                }
-                lastScrollTop = st <= 0 ? 0 : st;
-            } else {
-                ctaBar.classList.remove('cta-hidden');
-            }
+            const y = window.pageYOffset;
+            if (window.innerWidth <= 760 && y > lastY && y > 150) ctaBar.classList.add('cta-hidden');
+            else ctaBar.classList.remove('cta-hidden');
+            lastY = Math.max(y, 0);
         }, { passive: true });
 
-        // Degrees Modal Gallery Logic
+        // Diploma viewer
         const degrees = [
-            { src: "assets/diplome-ista.jpeg", titleIt: "Diploma ISTA — Gestione d'Impresa", titleEn: "ISTA Diploma — Business Management", titleFr: "Diplôme ISTA — Gestion des Entreprises" },
-            { src: "assets/licence-anglais.jpeg", titleIt: "Laurea Triennale — Università Ibn Zohr", titleEn: "Bachelor's Degree — Ibn Zohr University", titleFr: "Licence — Université Ibn Zohr" },
-            { src: "assets/baccalaureat.jpeg", titleIt: "Diploma di Maturità — Lettere Moderne", titleEn: "High School Diploma — Modern Literature", titleFr: "Baccalauréat — Lettres Modernes" }
+            { src: 'assets/diplome-ista.jpeg', it: "Diploma ISTA — Gestione d'Impresa", en: 'ISTA Diploma — Business Management', fr: 'Diplôme ISTA — Gestion des Entreprises' },
+            { src: 'assets/licence-anglais.jpeg', it: 'Laurea Triennale — Università Ibn Zohr', en: "Bachelor's Degree — Ibn Zohr University", fr: 'Licence — Université Ibn Zohr' },
+            { src: 'assets/baccalaureat.jpeg', it: 'Diploma di Maturità — Lettere Moderne', en: 'High School Diploma — Modern Literature', fr: 'Baccalauréat — Lettres Modernes' }
         ];
-
         let currentIndex = 0;
-        const modal = document.getElementById("degreeModal");
-        const modalImg = document.getElementById("modalImage");
-        const modalCaption = document.getElementById("modalCaption");
+        const modal = document.getElementById('degreeModal');
+        const modalImg = document.getElementById('modalImage');
+        const modalCaption = document.getElementById('modalCaption');
 
-        function openModal(index) {
-            modal.style.display = "flex";
-            setTimeout(() => { modal.style.opacity = "1"; }, 10);
-            document.body.style.overflow = "hidden";
-            showImage(index || 0);
-        }
-
-        function closeModal(e) {
-            if (e === undefined || e.target === modal || e.target.classList.contains('modal-close')) {
-                modal.style.opacity = "0";
-                setTimeout(() => {
-                    modal.style.display = "none";
-                    document.body.style.overflow = "auto";
-                }, 250);
-            }
-        }
-
-        function changeImage(step) {
-            currentIndex += step;
-            if (currentIndex >= degrees.length) currentIndex = 0;
-            if (currentIndex < 0) currentIndex = degrees.length - 1;
-            showImage(currentIndex);
-        }
-
-        function showImage(index) {
-            currentIndex = index;
+        function showImage(i) {
+            currentIndex = (i + degrees.length) % degrees.length;
             modalImg.src = degrees[currentIndex].src;
-
-            const isIt = document.getElementById('lang-it').checked;
-            const isFr = document.getElementById('lang-fr').checked;
-
-            if (isIt) modalCaption.textContent = degrees[currentIndex].titleIt;
-            else if (isFr) modalCaption.textContent = degrees[currentIndex].titleFr;
-            else modalCaption.textContent = degrees[currentIndex].titleEn;
+            modalCaption.textContent = degrees[currentIndex][activeLang()];
             modalImg.alt = modalCaption.textContent;
         }
-
-        document.addEventListener('keydown', function (event) {
-            if (event.key === "Escape" && modal.style.display === "flex") {
-                closeModal();
+        function openModal(i) {
+            modal.style.display = 'flex';
+            setTimeout(function () { modal.style.opacity = '1'; }, 10);
+            document.body.style.overflow = 'hidden';
+            showImage(i || 0);
+        }
+        function closeModal(e) {
+            if (e === undefined || e.target === modal || e.target.classList.contains('modal-close')) {
+                modal.style.opacity = '0';
+                setTimeout(function () { modal.style.display = 'none'; document.body.style.overflow = ''; }, 250);
             }
+        }
+        function changeImage(step) { showImage(currentIndex + step); }
+
+        document.addEventListener('keydown', function (e) {
+            if (modal.style.display !== 'flex') return;
+            if (e.key === 'Escape') closeModal();
+            if (e.key === 'ArrowRight') changeImage(1);
+            if (e.key === 'ArrowLeft') changeImage(-1);
         });
     </script>
-    <script src="slides.js"></script>
 </body>
 
 </html>
