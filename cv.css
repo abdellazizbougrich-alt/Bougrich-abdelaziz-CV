@@ -232,30 +232,30 @@ section h2 {
 }
 
 /* ---------- Print / PDF (Strictly 1 A4 Page) ---------- */
-@page { size: A4; margin: 9mm 14mm; }
+@page { size: A4; margin: 9mm 12mm; }
 
 @media print {
-    body { background: #fff; padding: 0; font-size: 11px; line-height: 1.32; }
+    body { background: #fff; padding: 0; font-size: 12px; line-height: 1.34; }
     .no-print { display: none !important; }
     .page { max-width: none; padding: 0; box-shadow: none; }
-    .cv-header { margin-bottom: 8px; gap: 16px; }
-    .cv-header h1 { font-size: 24px; line-height: 1.1; }
-    .cv-header .subtitle { font-size: 13px; margin-top: 2px; }
-    .photo { width: 74px; height: 74px; }
-    section { margin-top: 8px; }
-    section h2 { font-size: 12px; padding-bottom: 2px; margin-bottom: 4px; }
-    .contact-grid { gap: 2px 22px; font-size: 11px; }
-    .entry { margin-bottom: 5px; }
-    .entry-date, .entry-org { font-size: 11px; margin-bottom: 1px; }
-    .entry ul { padding-left: 14px; }
+    .cv-header { margin-bottom: 9px; gap: 18px; }
+    .cv-header h1 { font-size: 27px; line-height: 1.1; }
+    .cv-header .subtitle { font-size: 14px; margin-top: 3px; }
+    .photo { width: 82px; height: 82px; }
+    section { margin-top: 8.5px; }
+    section h2 { font-size: 13px; padding-bottom: 2px; margin-bottom: 4.5px; }
+    .contact-grid { gap: 2px 24px; font-size: 11.8px; }
+    .entry { margin-bottom: 5.5px; }
+    .entry-date, .entry-org { font-size: 11.5px; margin-bottom: 1px; }
+    .entry ul { padding-left: 15px; }
     .entry li { margin-bottom: 0.5px; }
-    .two-col { gap: 1.5px 22px; }
+    .two-col { gap: 2px 24px; }
     .kv { padding: 1px 0; }
-    .skills-block + .skills-block { margin-top: 4px; }
-    .skills-block h3 { font-size: 11.5px; margin-bottom: 1.5px; }
-    .skills-list { gap: 1.5px 22px; }
+    .skills-block + .skills-block { margin-top: 4.5px; }
+    .skills-block h3 { font-size: 12px; margin-bottom: 1.5px; }
+    .skills-list { gap: 1.5px 24px; }
     .letter-meta { margin-bottom: 16px; }
-    .letter-text p { margin-bottom: 11px; line-height: 1.6; font-size: 12.5px; }
+    .letter-text p { margin-bottom: 11px; line-height: 1.6; font-size: 13px; }
     .entry, .kv, .skills-list li { break-inside: avoid; }
     section h2 { break-after: avoid; }
     a { text-decoration: none; }
