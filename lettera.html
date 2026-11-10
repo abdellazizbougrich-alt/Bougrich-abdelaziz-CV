@@ -5,501 +5,244 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lettera di Presentazione — Abdelaziz Bougrich</title>
-    <!-- SEO & Accessibility -->
     <meta name="description"
         content="Lettera di Presentazione di Abdelaziz Bougrich — Professionista Tecnico-Commerciale residente a Bologna, Italia.">
     <link rel="icon" type="image/svg+xml"
-        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f172a'/><text x='16' y='21' font-family='sans-serif' font-size='13' font-weight='700' fill='white' text-anchor='middle'>AB</text></svg>">
-    <meta name="theme-color" content="#dc2626">
-    <link rel="stylesheet" href="style.css">
-    <script>document.documentElement.classList.add('js');</script>
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1a1a'/><text x='16' y='21' font-family='sans-serif' font-size='13' font-weight='700' fill='white' text-anchor='middle'>AB</text></svg>">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="cv.css">
 </head>
 
 <body>
-    <!-- Language Toggles -->
+    <!-- Language toggles (must stay before the other blocks) -->
     <input type="radio" name="lang-switch" id="lang-it" checked class="lang-toggle">
     <input type="radio" name="lang-switch" id="lang-en" class="lang-toggle">
     <input type="radio" name="lang-switch" id="lang-fr" class="lang-toggle">
 
     <div class="top-bar no-print">
         <nav class="doc-nav" aria-label="Document Navigation">
-            <a href="index.html" class="doc-nav-link">
-                <span data-lang="it">Curriculum Vitae</span>
-                <span data-lang="en">Curriculum Vitae</span>
-                <span data-lang="fr">Curriculum Vitae</span>
-            </a>
+            <a href="index.html" class="doc-nav-link">Curriculum Vitae</a>
             <a href="lettera.html" class="doc-nav-link active">
                 <span data-lang="it">Lettera di Presentazione</span>
                 <span data-lang="en">Cover Letter</span>
                 <span data-lang="fr">Lettre de Motivation</span>
             </a>
         </nav>
-        <div class="lang-controls" role="group" aria-label="Language Selector">
+        <div class="lang-controls" role="group" aria-label="Language">
             <label for="lang-it" class="lang-btn">IT</label>
             <label for="lang-en" class="lang-btn">EN</label>
             <label for="lang-fr" class="lang-btn">FR</label>
         </div>
     </div>
 
-    <div class="cv-wrapper">
-        <!-- Sidebar: Photo, Contact, Driving Licences, Languages -->
-        <aside class="sidebar">
-            <div class="photo-container">
-                <img src="profile-placeholder.jpeg" alt="Abdelaziz Bougrich" class="profile-photo">
+    <main class="page">
+
+        <!-- ================= HEADER ================= -->
+        <header class="cv-header">
+            <div>
+                <h1>Abdelaziz Bougrich</h1>
+                <p class="subtitle" data-lang="it">Professionista Tecnico-Commerciale &amp; Gestione Clienti</p>
+                <p class="subtitle" data-lang="en">Technical Sales &amp; Client Relations Professional</p>
+                <p class="subtitle" data-lang="fr">Professionnel Technico-Commercial &amp; Relation Client</p>
+            </div>
+            <img src="profile-placeholder.jpeg" alt="Abdelaziz Bougrich" class="photo">
+        </header>
+
+        <!-- ================= CONTACT ================= -->
+        <section id="contact">
+            <h2><span data-lang="it">Contatti</span><span data-lang="en">Contact</span><span data-lang="fr">Contact</span></h2>
+            <dl class="contact-grid">
+                <div>
+                    <dt><span data-lang="it">Telefono</span><span data-lang="en">Phone</span><span data-lang="fr">Téléphone</span></dt>
+                    <dd><a href="tel:+393534875880">+39 353 487 5880</a></dd>
+                </div>
+                <div>
+                    <dt>Email</dt>
+                    <dd><a class="email-trigger" href="mailto:abdellaziz.bougrich@gmail.com">abdellaziz.bougrich@gmail.com</a></dd>
+                </div>
+                <div>
+                    <dt><span data-lang="it">Indirizzo</span><span data-lang="en">Address</span><span data-lang="fr">Adresse</span></dt>
+                    <dd><span data-lang="it">40131 Bologna, Italia</span><span data-lang="en">40131 Bologna, Italy</span><span data-lang="fr">40131 Bologne, Italie</span></dd>
+                </div>
+                <div>
+                    <dt>LinkedIn</dt>
+                    <dd><a href="https://www.linkedin.com/in/abdelaziz-bougrich-a13671155/" target="_blank"
+                            rel="noopener noreferrer">linkedin.com/in/abdelaziz-bougrich</a></dd>
+                </div>
+                <div>
+                    <dt><span data-lang="it">Patenti</span><span data-lang="en">Driving licences</span><span data-lang="fr">Permis</span></dt>
+                    <dd>B, C, D, E, EB, EC, ED</dd>
+                </div>
+                <div>
+                    <dt><span data-lang="it">Disponibilità</span><span data-lang="en">Availability</span><span data-lang="fr">Disponibilité</span></dt>
+                    <dd><span data-lang="it">Immediata</span><span data-lang="en">Immediate</span><span data-lang="fr">Immédiate</span></dd>
+                </div>
+            </dl>
+        </section>
+
+        <!-- ================= LETTER BODY ================= -->
+        <section id="lettera">
+            <h2>
+                <span data-lang="it">Lettera di Presentazione</span>
+                <span data-lang="en">Cover Letter</span>
+                <span data-lang="fr">Lettre de Motivation</span>
+            </h2>
+
+            <div class="letter-meta">
+                <div class="letter-recipient">
+                    <div data-lang="it">
+                        <p><strong>Alla cortese attenzione dell'Ufficio Risorse Umane / Direzione Aziendale</strong></p>
+                        <p>Gentile Responsabile della Selezione,</p>
+                    </div>
+                    <div data-lang="en">
+                        <p><strong>To the attention of the Human Resources Department / Hiring Management</strong></p>
+                        <p>Dear Hiring Manager,</p>
+                    </div>
+                    <div data-lang="fr">
+                        <p><strong>À l'attention de la Direction des Ressources Humaines / Recrutement</strong></p>
+                        <p>Madame, Monsieur le Responsable du Recrutement,</p>
+                    </div>
+                </div>
+                <p class="letter-date">
+                    <span data-lang="it">Bologna, Italia</span>
+                    <span data-lang="en">Bologna, Italy</span>
+                    <span data-lang="fr">Bologne, Italie</span>
+                </p>
             </div>
 
-            <!-- Availability Badge -->
-            <div class="availability-badge no-print">
-                <span class="badge-dot" aria-hidden="true"></span>
-                <div class="badge-text">
-                    <strong class="badge-status">
-                        <span data-lang="it">Disponibile per nuove opportunità</span>
-                        <span data-lang="en">Open to Work</span>
-                        <span data-lang="fr">Ouvert aux opportunités</span>
-                    </strong>
-                    <span class="badge-notice">
-                        <span data-lang="it">Disponibilità immediata · Bologna</span>
-                        <span data-lang="en">Immediate availability · Bologna</span>
-                        <span data-lang="fr">Disponibilité immédiate · Bologne</span>
-                    </span>
-                </div>
+            <div class="letter-text" data-lang="it">
+                <p>Con la presente desidero sottoporre alla Vostra cortese attenzione la mia candidatura. Forte di
+                    un'esperienza consolidata di oltre cinque anni nel settore tecnico-commerciale, nell'assistenza
+                    clienti e nella gestione operativa di magazzino e punto vendita, sono oggi fortemente motivato a
+                    mettere le mie competenze al servizio della Vostra realtà aziendale in Italia.</p>
+                <p>Nel corso del mio percorso professionale, in particolare nel ruolo di Rappresentante
+                    Tecnico-Commerciale presso EGLO Leuchten GmbH, ho sviluppato solide capacità relazionali,
+                    organizzative e di negoziazione, gestendo con successo il portafoglio clienti, la logistica
+                    degli ordini e il controllo delle scorte. Confrontarmi quotidianamente con obiettivi concreti e
+                    scadenze operative mi ha permesso di affinare un approccio pratico, affidabile e orientato al
+                    problem-solving.</p>
+                <p>Oltre alle competenze commerciali e amministrative, sono quadrilingue (arabo, inglese, francese,
+                    italiano) e in possesso delle patenti di guida categorie <strong>B, C, D, E, EB, EC, ED</strong>,
+                    garantendo piena autonomia negli spostamenti, disponibilità a trasferte e flessibilità per mansioni
+                    sia tecnico-commerciali sia logistiche e di trasporto.</p>
+                <p>Come evidenziato nel Curriculum Vitae allegato, offro disponibilità immediata su Bologna e
+                    provincia, serietà professionale e una forte volontà di crescita. Sarei lieto di approfondire la
+                    mia candidatura in sede di colloquio conoscitivo.</p>
+                <p>In attesa di un Vostro gentile riscontro, porgo distinti saluti.</p>
             </div>
 
-            <!-- Contatti -->
-            <div class="sidebar-section" id="contatti">
-                <h2 data-lang="it">Contatti</h2>
-                <h2 data-lang="en">Contact</h2>
-                <h2 data-lang="fr">Coordonnées</h2>
-                <div class="contact-info">
-                    <p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                            class="contact-icon" aria-hidden="true">
-                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                            <circle cx="12" cy="10" r="3"></circle>
-                        </svg>
-                        <span data-lang="it">Via F. Zanardi 292/2, 40131 Bologna (BO), Italia</span>
-                        <span data-lang="en">Via F. Zanardi 292/2, 40131 Bologna (BO), Italy</span>
-                        <span data-lang="fr">Via F. Zanardi 292/2, 40131 Bologne (BO), Italie</span>
-                    </p>
-                    <p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                            class="contact-icon" aria-hidden="true">
-                            <path
-                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                            </path>
-                        </svg>
-                        <a href="tel:+393534875880">+39 353 487 5880</a>
-                    </p>
-                    <p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                            class="contact-icon" aria-hidden="true">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
-                            </path>
-                            <polyline points="22,6 12,13 2,6"></polyline>
-                        </svg>
-                        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=abdellaziz.bougrich@gmail.com&amp;su=Candidatura%20-%20Abdelaziz%20Bougrich"
-                            target="_blank" rel="noopener noreferrer"
-                            class="email-trigger">abdellaziz.bougrich@gmail.com</a>
-                    </p>
-                    <p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                            class="contact-icon" aria-hidden="true">
-                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
-                            </path>
-                            <rect x="2" y="9" width="4" height="12"></rect>
-                            <circle cx="4" cy="4" r="2"></circle>
-                        </svg>
-                        <a href="https://www.linkedin.com/in/abdelaziz-bougrich-a13671155/" target="_blank"
-                            rel="noopener noreferrer">linkedin.com/in/abdelaziz-bougrich</a>
-                    </p>
-                    <p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                            class="contact-icon" aria-hidden="true">
-                            <circle cx="12" cy="12" r="10"></circle>
-                            <line x1="2" y1="12" x2="22" y2="12"></line>
-                            <path
-                                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
-                            </path>
-                        </svg>
-                        <a href="https://abdellazizbougrich-alt.github.io/Abdelaziz-Bougrich-portfolio/" target="_blank"
-                            rel="noopener noreferrer">Portfolio Professionale</a>
-                    </p>
-                </div>
+            <div class="letter-text" data-lang="en">
+                <p>I am writing to submit my application for a position within your organization. Backed by over
+                    five years of consolidated experience in technical sales, customer service, and store/warehouse
+                    operations, I am highly motivated to contribute my skills and work ethic to your company in
+                    Italy.</p>
+                <p>Throughout my career, particularly as a Technical Sales Representative at EGLO Leuchten GmbH, I
+                    have developed strong interpersonal, organizational, and negotiation skills, successfully
+                    managing client portfolios, order logistics, and stock control. Working daily toward concrete
+                    targets has shaped a practical, reliable, and problem-solving-oriented approach.</p>
+                <p>In addition to my commercial and administrative background, I am fluent in four languages (Arabic,
+                    English, French, Italian) and hold full driving licences across categories <strong>B, C, D, E, EB,
+                        EC, ED</strong>, ensuring complete mobility, readiness for business travel, and versatility
+                    across commercial, logistics, and transport operations.</p>
+                <p>As detailed in my enclosed Curriculum Vitae, I am immediately available in Bologna and the
+                    surrounding region. I would welcome the opportunity to discuss my qualifications further in a
+                    personal interview.</p>
+                <p>Thank you for your time and consideration. Sincerely,</p>
             </div>
 
-            <!-- Patenti di Guida -->
-            <div class="sidebar-section" id="competenze">
-                <h2 data-lang="it">Patenti di Guida</h2>
-                <h2 data-lang="en">Driving Licences</h2>
-                <h2 data-lang="fr">Permis de Conduire</h2>
-                <div class="cv-driving-block">
-                    <div class="cv-driving-header">
-                        <span class="cv-driving-badge" aria-hidden="true">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cv-driving-ico">
-                                <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"></path>
-                                <circle cx="7" cy="17" r="2"></circle>
-                                <path d="M9 17h6"></path>
-                                <circle cx="17" cy="17" r="2"></circle>
-                            </svg>
-                        </span>
-                        <span class="cv-driving-title">
-                            <span data-lang="it">Categorie Abilitate</span>
-                            <span data-lang="en">Licensed Categories</span>
-                            <span data-lang="fr">Catégories Validées</span>
-                        </span>
-                        <span class="cv-driving-count" aria-hidden="true">7</span>
-                    </div>
-                    <div class="cv-licence-badges" role="list" aria-label="Driving Licences B, C, D, E, EB, EC, ED">
-                        <span class="cv-lic-tile" role="listitem" style="--i:0"
-                            title="Categoria B — Autovetture / Light Vehicles">
-                            <svg class="cv-lic-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"></path>
-                                <circle cx="7" cy="17" r="2"></circle>
-                                <path d="M9 17h6"></path>
-                                <circle cx="17" cy="17" r="2"></circle>
-                            </svg>
-                            <b class="cv-lic-letter">B</b>
-                        </span>
-                        <span class="cv-lic-tile" role="listitem" style="--i:1"
-                            title="Categoria C — Autocarri &gt;3.5t / Heavy Trucks">
-                            <svg class="cv-lic-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path>
-                                <path d="M15 18H9"></path>
-                                <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"></path>
-                                <circle cx="17" cy="18" r="2"></circle>
-                                <circle cx="7" cy="18" r="2"></circle>
-                            </svg>
-                            <b class="cv-lic-letter">C</b>
-                        </span>
-                        <span class="cv-lic-tile" role="listitem" style="--i:2"
-                            title="Categoria D — Autobus / Passenger Transport">
-                            <svg class="cv-lic-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M8 6v6"></path>
-                                <path d="M15 6v6"></path>
-                                <path d="M2 12h19.6"></path>
-                                <path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"></path>
-                                <circle cx="7" cy="18" r="2"></circle>
-                                <path d="M9 18h5"></path>
-                                <circle cx="16" cy="18" r="2"></circle>
-                            </svg>
-                            <b class="cv-lic-letter">D</b>
-                        </span>
-                        <span class="cv-lic-tile" role="listitem" style="--i:3"
-                            title="Categoria E — Rimorchi Pesanti / Heavy Trailers">
-                            <svg class="cv-lic-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <rect x="2" y="5" width="16" height="11" rx="1.5"></rect>
-                                <path d="M18 13h4"></path>
-                                <circle cx="7" cy="18.5" r="2"></circle>
-                                <circle cx="13" cy="18.5" r="2"></circle>
-                            </svg>
-                            <b class="cv-lic-letter">E</b>
-                        </span>
-                        <span class="cv-lic-tile cv-lic-trailer" role="listitem" style="--i:4"
-                            title="Categoria EB — Auto + Rimorchio / Vehicle + Trailer">
-                            <svg class="cv-lic-svg" viewBox="0 0 48 24" fill="none" stroke="currentColor"
-                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"></path>
-                                <circle cx="7" cy="17" r="2"></circle>
-                                <path d="M9 17h6"></path>
-                                <circle cx="17" cy="17" r="2"></circle>
-                                <path d="M22 14h5"></path>
-                                <rect x="27" y="8" width="19" height="8" rx="1.5"></rect>
-                                <circle cx="33" cy="18" r="2"></circle>
-                                <circle cx="40" cy="18" r="2"></circle>
-                            </svg>
-                            <b class="cv-lic-letter">EB</b>
-                        </span>
-                        <span class="cv-lic-tile cv-lic-trailer" role="listitem" style="--i:5"
-                            title="Categoria EC — Autoarticolati / Articulated Heavy Trucks">
-                            <svg class="cv-lic-svg" viewBox="0 0 48 24" fill="none" stroke="currentColor"
-                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path>
-                                <path d="M15 18H9"></path>
-                                <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"></path>
-                                <circle cx="17" cy="18" r="2"></circle>
-                                <circle cx="7" cy="18" r="2"></circle>
-                                <path d="M22 14h5"></path>
-                                <rect x="27" y="6" width="19" height="10" rx="1.5"></rect>
-                                <circle cx="33" cy="18" r="2"></circle>
-                                <circle cx="40" cy="18" r="2"></circle>
-                            </svg>
-                            <b class="cv-lic-letter">EC</b>
-                        </span>
-                        <span class="cv-lic-tile cv-lic-trailer" role="listitem" style="--i:6"
-                            title="Categoria ED — Autosnodati / Articulated Coaches">
-                            <svg class="cv-lic-svg" viewBox="0 0 48 24" fill="none" stroke="currentColor"
-                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M8 6v6"></path>
-                                <path d="M15 6v6"></path>
-                                <path d="M2 12h19.6"></path>
-                                <path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"></path>
-                                <circle cx="7" cy="18" r="2"></circle>
-                                <path d="M9 18h5"></path>
-                                <circle cx="16" cy="18" r="2"></circle>
-                                <path d="M22 14h5"></path>
-                                <rect x="27" y="7" width="19" height="9" rx="1.5"></rect>
-                                <circle cx="33" cy="18" r="2"></circle>
-                                <circle cx="40" cy="18" r="2"></circle>
-                            </svg>
-                            <b class="cv-lic-letter">ED</b>
-                        </span>
-                    </div>
-                    <p class="cv-driving-note">
-                        <span data-lang="it">Patenti B, C, D, E, EB, EC, ED · Disponibile a trasferte</span>
-                        <span data-lang="en">Licences B, C, D, E, EB, EC, ED · Available for travel</span>
-                        <span data-lang="fr">Permis B, C, D, E, EB, EC, ED · Disponible pour déplacements</span>
-                    </p>
-                </div>
+            <div class="letter-text" data-lang="fr">
+                <p>Par la présente, je vous soumets ma candidature au sein de votre entreprise. Fort d'une
+                    expérience consolidée de plus de cinq ans dans le secteur technico-commercial, le service client
+                    et la gestion des stocks, je suis pleinement motivé à mettre mes compétences au service de votre
+                    organisation en Italie.</p>
+                <p>Au cours de mon parcours professionnel, notamment en tant que Représentant Technico-Commercial
+                    chez EGLO Leuchten GmbH, j'ai développé de solides capacités relationnelles, organisationnelles
+                    et de négociation, en assurant la gestion du portefeuille clients, le suivi logistique des
+                    commandes et le contrôle des inventaires.</p>
+                <p>En complément de mes compétences commerciales et administratives, je suis quadrilingue (arabe,
+                    anglais, français, italien) et titulaire des permis de conduire catégories <strong>B, C, D, E, EB,
+                        EC, ED</strong>, offrant une autonomie complète de déplacement et une grande polyvalence
+                    opérationnelle et logistique.</p>
+                <p>Disponible immédiatement à Bologne et dans sa région, je serais honoré de pouvoir échanger avec
+                    vous lors d'un entretien afin de vous exposer plus en détail mes motivations.</p>
+                <p>Dans l'attente de votre retour, je vous prie d'agréer, Madame, Monsieur, l'expression de mes
+                    salutations distinguées.</p>
             </div>
 
-            <!-- Lingue -->
-            <div class="sidebar-section" id="lingue">
-                <h2 data-lang="it">Lingue (QCER)</h2>
-                <h2 data-lang="en">Languages (CEFR)</h2>
-                <h2 data-lang="fr">Langues (CECRL)</h2>
-                <div class="lang-skill-group">
-                    <div class="lang-item">
-                        <div class="lang-info">
-                            <span class="lang-name" data-lang="it">Arabo</span>
-                            <span class="lang-name" data-lang="en">Arabic</span>
-                            <span class="lang-name" data-lang="fr">Arabe</span>
-                            <span class="lang-level" data-lang="it">C2 · Madrelingua</span>
-                            <span class="lang-level" data-lang="en">C2 · Native</span>
-                            <span class="lang-level" data-lang="fr">C2 · Langue maternelle</span>
-                        </div>
-                        <div class="lang-bar-bg">
-                            <div class="lang-bar-fill" style="width:100%;"></div>
-                        </div>
-                    </div>
-                    <div class="lang-item">
-                        <div class="lang-info">
-                            <span class="lang-name" data-lang="it">Inglese</span>
-                            <span class="lang-name" data-lang="en">English</span>
-                            <span class="lang-name" data-lang="fr">Anglais</span>
-                            <span class="lang-level" data-lang="it">C1 · Avanzato / Professionale</span>
-                            <span class="lang-level" data-lang="en">C1 · Full Professional</span>
-                            <span class="lang-level" data-lang="fr">C1 · Professionnel</span>
-                        </div>
-                        <div class="lang-bar-bg">
-                            <div class="lang-bar-fill" style="width:85%;"></div>
-                        </div>
-                    </div>
-                    <div class="lang-item">
-                        <div class="lang-info">
-                            <span class="lang-name" data-lang="it">Francese</span>
-                            <span class="lang-name" data-lang="en">French</span>
-                            <span class="lang-name" data-lang="fr">Français</span>
-                            <span class="lang-level" data-lang="it">B2 · Intermedio Superiore</span>
-                            <span class="lang-level" data-lang="en">B2 · Upper Intermediate</span>
-                            <span class="lang-level" data-lang="fr">B2 · Avancé</span>
-                        </div>
-                        <div class="lang-bar-bg">
-                            <div class="lang-bar-fill" style="width:75%;"></div>
-                        </div>
-                    </div>
-                    <div class="lang-item">
-                        <div class="lang-info">
-                            <span class="lang-name" data-lang="it">Italiano</span>
-                            <span class="lang-name" data-lang="en">Italian</span>
-                            <span class="lang-name" data-lang="fr">Italien</span>
-                            <span class="lang-level" data-lang="it">B1 · Intermedio</span>
-                            <span class="lang-level" data-lang="en">B1 · Intermediate</span>
-                            <span class="lang-level" data-lang="fr">B1 · Intermédiaire</span>
-                        </div>
-                        <div class="lang-bar-bg">
-                            <div class="lang-bar-fill" style="width:60%;"></div>
-                        </div>
-                    </div>
-                </div>
+            <div class="letter-sign">
+                <p class="letter-sign-name">Abdelaziz Bougrich</p>
             </div>
-        </aside>
+        </section>
 
-        <!-- Main Content: Cover Letter Text -->
-        <main class="main-content letter-content">
-            <header>
-                <h1><span class="first-name">Abdelaziz</span> <span class="last-name">BOUGRICH</span></h1>
-                <p class="subtitle" data-lang="it">Lettera di Presentazione — Candidatura Professionale</p>
-                <p class="subtitle" data-lang="en">Cover Letter — Professional Application</p>
-                <p class="subtitle" data-lang="fr">Lettre de Motivation — Candidature Professionnelle</p>
-            </header>
+    </main>
 
-            <section class="letter-body">
-                <p class="letter-date" data-lang="it">Bologna, Italia</p>
-                <p class="letter-date" data-lang="en">Bologna, Italy</p>
-                <p class="letter-date" data-lang="fr">Bologne, Italie</p>
-
-                <div class="letter-recipient" data-lang="it">
-                    <p><strong>Alla cortese attenzione dell'Ufficio Risorse Umane / Direzione Aziendale</strong></p>
-                    <p>Gentile Responsabile della Selezione,</p>
-                </div>
-                <div class="letter-recipient" data-lang="en">
-                    <p><strong>To the attention of the Human Resources Department / Hiring Management</strong></p>
-                    <p>Dear Hiring Manager,</p>
-                </div>
-                <div class="letter-recipient" data-lang="fr">
-                    <p><strong>À l'attention de la Direction des Ressources Humaines / Recrutement</strong></p>
-                    <p>Madame, Monsieur le Responsable du Recrutement,</p>
-                </div>
-
-                <div class="letter-text" data-lang="it">
-                    <p>Con la presente desidero sottoporre alla Vostra cortese attenzione la mia candidatura. Forte di
-                        un'esperienza consolidata di oltre cinque anni nel settore tecnico-commerciale, nell'assistenza
-                        clienti e nella gestione operativa di magazzino e punto vendita, sono oggi fortemente motivato a
-                        mettere le mie competenze al servizio della Vostra realtà aziendale in Italia.</p>
-                    <p>Nel corso del mio percorso professionale, in particolare nel ruolo di Rappresentante
-                        Tecnico-Commerciale presso EGLO Leuchten GmbH, ho sviluppato solide capacità relazionali,
-                        organizzative e di negoziazione, gestendo con successo il portafoglio clienti, la logistica
-                        degli ordini e il controllo delle scorte. Confrontarmi quotidianamente con obiettivi concreti e
-                        scadenze operative mi ha permesso di affinare un approccio pratico, affidabile e orientato al
-                        problem-solving.</p>
-                    <p>Oltre alle competenze commerciali e amministrative, sono in possesso delle patenti di guida
-                        categorie <strong>B, C, D, E, EB, EC, ED</strong>, garantendo piena autonomia negli spostamenti,
-                        disponibilità a trasferte e flessibilità per mansioni sia tecnico-commerciali sia logistiche e
-                        di trasporto.</p>
-                    <p>Come evidenziato nel Curriculum Vitae allegato, offro disponibilità immediata su Bologna e
-                        provincia, serietà professionale e una forte volontà di crescita. Sarei lieto di approfondire la
-                        mia candidatura in sede di colloquio conoscitivo.</p>
-                    <p>In attesa di un Vostro gentile riscontro, porgo distinti saluti.</p>
-                </div>
-
-                <div class="letter-text" data-lang="en">
-                    <p>I am writing to submit my application for a position within your organization. Backed by over
-                        five years of consolidated experience in technical sales, customer service, and store/warehouse
-                        operations, I am highly motivated to contribute my skills and work ethic to your company in
-                        Italy.</p>
-                    <p>Throughout my career, particularly as a Technical Sales Representative at EGLO Leuchten GmbH, I
-                        have developed strong interpersonal, organizational, and negotiation skills, successfully
-                        managing client portfolios, order logistics, and stock control. Working daily toward concrete
-                        targets has shaped a practical, reliable, and problem-solving-oriented approach.</p>
-                    <p>In addition to my commercial and administrative background, I hold full driving licences across
-                        categories <strong>B, C, D, E, EB, EC, ED</strong>, ensuring complete mobility, readiness for
-                        business travel, and versatility across commercial, logistics, and transport operations.</p>
-                    <p>As detailed in my enclosed Curriculum Vitae, I am immediately available in Bologna and the
-                        surrounding region. I would welcome the opportunity to discuss my qualifications further in a
-                        personal interview.</p>
-                    <p>Thank you for your time and consideration. Sincerely,</p>
-                </div>
-
-                <div class="letter-text" data-lang="fr">
-                    <p>Par la présente, je vous soumets ma candidature au sein de votre entreprise. Fort d'une
-                        expérience consolidée de plus de cinq ans dans le secteur technico-commercial, le service client
-                        et la gestion des stocks, je suis pleinement motivé à mettre mes compétences au service de votre
-                        organisation en Italie.</p>
-                    <p>Au cours de mon parcours professionnel, notamment en tant que Représentant Technico-Commercial
-                        chez EGLO Leuchten GmbH, j'ai développé de solides capacités relationnelles, organisationnelles
-                        et de négociation, en assurant la gestion du portefeuille clients, le suivi logistique des
-                        commandes et le contrôle des inventaires.</p>
-                    <p>En complément de mes compétences commerciales et administratives, je suis titulaire des permis de
-                        conduire catégories <strong>B, C, D, E, EB, EC, ED</strong>, offrant une autonomie complète de
-                        déplacement et une grande polyvalence opérationnelle et logistique.</p>
-                    <p>Disponible immédiatement à Bologne et dans sa région, je serais honoré de pouvoir échanger avec
-                        vous lors d'un entretien afin de vous exposer plus en détail mes motivations.</p>
-                    <p>Dans l'attente de votre retour, je vous prie d'agréer, Madame, Monsieur, l'expression de mes
-                        salutations distinguées.</p>
-                </div>
-            </section>
-
-            <!-- Signature Footer -->
-            <footer class="cv-footer">
-                <div class="cv-signature">
-                    <span class="cv-signature-name">Abdelaziz Bougrich</span>
-                </div>
-            </footer>
-        </main>
-    </div>
-
-    <!-- Floating CTA Action Bar -->
+    <!-- Floating actions -->
     <div class="cta-bar no-print">
-        <a class="cta-btn cta-print" onclick="printLetter(event)" href="#" role="button" aria-label="Stampa Lettera">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <polyline points="6 9 6 2 18 2 18 9"></polyline>
-                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
-                <rect x="6" y="14" width="12" height="8"></rect>
-            </svg>
-            <span data-lang="it">Stampa / PDF</span><span data-lang="en">Print / PDF</span><span
-                data-lang="fr">Imprimer / PDF</span>
+        <a class="cta-btn primary" href="#" onclick="printLetter(event)" role="button">
+            <span data-lang="it">Scarica PDF</span><span data-lang="en">Download PDF</span><span data-lang="fr">Télécharger PDF</span>
         </a>
-        <a class="cta-btn cta-email email-trigger"
-            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=abdellaziz.bougrich@gmail.com&amp;su=Candidatura%20-%20Abdelaziz%20Bougrich"
-            target="_blank" rel="noopener noreferrer" aria-label="Email">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                <polyline points="22,6 12,13 2,6"></polyline>
-            </svg>
-            <span data-lang="it">Contattami</span><span data-lang="en">Email Me</span><span
-                data-lang="fr">M'écrire</span>
+        <a class="cta-btn email-trigger" href="mailto:abdellaziz.bougrich@gmail.com">
+            <span data-lang="it">Email</span><span data-lang="en">Email</span><span data-lang="fr">E-mail</span>
         </a>
+        <a class="cta-btn"
+            href="https://wa.me/393534875880?text=Buongiorno%20Abdelaziz%2C%20ho%20visionato%20il%20suo%20CV%20e%20vorrei%20contattarla."
+            target="_blank" rel="noopener noreferrer">WhatsApp</a>
     </div>
 
     <script>
-        function printLetter(e) {
-            if (e) e.preventDefault();
-            const orig = document.title;
-            const isIt = document.getElementById('lang-it').checked;
-            const isFr = document.getElementById('lang-fr').checked;
-            if (isIt) document.title = 'Lettera_Presentazione_Abdelaziz_Bougrich_IT';
-            else if (isFr) document.title = 'Lettre_Motivation_Abdelaziz_Bougrich_FR';
-            else document.title = 'Cover_Letter_Abdelaziz_Bougrich_EN';
-            window.print();
-            setTimeout(() => { document.title = orig; }, 1500);
+        function activeLang() {
+            if (document.getElementById('lang-fr').checked) return 'fr';
+            if (document.getElementById('lang-en').checked) return 'en';
+            return 'it';
         }
 
-        function isMobileDevice() {
-            return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) ||
-                (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+        function printLetter(e) {
+            if (e) e.preventDefault();
+            const original = document.title;
+            const names = {
+                it: 'Lettera_Presentazione_Abdelaziz_Bougrich_IT',
+                en: 'Cover_Letter_Abdelaziz_Bougrich_EN',
+                fr: 'Lettre_Motivation_Abdelaziz_Bougrich_FR'
+            };
+            document.title = names[activeLang()];
+            window.print();
+            setTimeout(function () { document.title = original; }, 1500);
         }
 
         function updateEmailLinks() {
             const email = 'abdellaziz.bougrich@gmail.com';
-            const isIt = document.getElementById('lang-it').checked;
-            const isFr = document.getElementById('lang-fr').checked;
-
-            let subject = 'Job Application - Abdelaziz Bougrich';
-            if (isIt) subject = 'Candidatura - Abdelaziz Bougrich';
-            else if (isFr) subject = 'Candidature - Abdelaziz Bougrich';
-
-            const encodedSubject = encodeURIComponent(subject);
-            const mobile = isMobileDevice();
-
+            const subjects = { it: 'Candidatura - Abdelaziz Bougrich', en: 'Job Application - Abdelaziz Bougrich', fr: 'Candidature - Abdelaziz Bougrich' };
+            const subject = encodeURIComponent(subjects[activeLang()]);
+            const mobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
             document.querySelectorAll('.email-trigger').forEach(function (link) {
                 if (mobile) {
-                    link.href = 'mailto:' + email + '?subject=' + encodedSubject;
+                    link.href = 'mailto:' + email + '?subject=' + subject;
                     link.removeAttribute('target');
-                    link.removeAttribute('rel');
                 } else {
-                    link.href = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + email + '&su=' + encodedSubject;
-                    link.setAttribute('target', '_blank');
-                    link.setAttribute('rel', 'noopener noreferrer');
+                    link.href = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + email + '&su=' + subject;
+                    link.target = '_blank';
+                    link.rel = 'noopener noreferrer';
                 }
             });
         }
-
         updateEmailLinks();
 
         document.querySelectorAll('input[name="lang-switch"]').forEach(function (radio) {
             radio.addEventListener('change', function () {
-                const lang = this.id.replace('lang-', '');
-                document.documentElement.setAttribute('lang', lang);
+                document.documentElement.lang = activeLang();
                 updateEmailLinks();
             });
         });
-    </script>
 
-    <script src="slides.js"></script>
+        let lastY = 0;
+        const ctaBar = document.querySelector('.cta-bar');
+        window.addEventListener('scroll', function () {
+            const y = window.pageYOffset;
+            if (window.innerWidth <= 760 && y > lastY && y > 150) ctaBar.classList.add('cta-hidden');
+            else ctaBar.classList.remove('cta-hidden');
+            lastY = Math.max(y, 0);
+        }, { passive: true });
+    </script>
 </body>
 
 </html>

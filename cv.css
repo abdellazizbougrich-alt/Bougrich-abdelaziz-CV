@@ -105,6 +105,17 @@ section h2 {
 /* ---------- Summary ---------- */
 .summary { text-align: justify; }
 
+/* ---------- Cover Letter ---------- */
+.letter-meta {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    gap: 16px; margin-bottom: 18px;
+}
+.letter-recipient p { margin-bottom: 4px; }
+.letter-date { color: var(--muted); white-space: nowrap; }
+.letter-text p { margin-bottom: 12px; text-align: justify; line-height: 1.65; }
+.letter-sign { margin-top: 28px; }
+.letter-sign-name { font-size: 16px; font-weight: 700; color: var(--ink); }
+
 /* ---------- Entries (experience / education) ---------- */
 .entry { margin-bottom: 13px; }
 .entry:last-child { margin-bottom: 0; }
@@ -192,6 +203,8 @@ section h2 {
     .entry-head { flex-direction: column; gap: 0; }
     .entry li { text-align: left; }
     .summary { text-align: left; }
+    .letter-meta { flex-direction: column-reverse; gap: 6px; }
+    .letter-text p { text-align: left; }
     .top-bar { padding: 8px 10px; }
     .doc-nav-link { padding: 5px 8px; font-size: 12px; }
     .cta-btn { padding: 8px 10px; font-size: 12px; }
